@@ -13,6 +13,7 @@ export interface Dining {
     location: string;
     description: string;
     imageUrl: string;
+    link?: string;
 }
 
 export interface PressFeature {

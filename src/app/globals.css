@@ -34,8 +34,8 @@
 
     --radius: 0.5rem;
 
-    --font-inter: 'Inter', sans-serif;
-    --font-playfair: 'Playfair Display', serif;
+    --font-sans: 'Roboto', sans-serif;
+    --font-serif: 'Roboto Slab', serif;
   }
 
   .dark {

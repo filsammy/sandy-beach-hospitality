@@ -4,7 +4,7 @@ import { Palmtree, Instagram, Facebook } from 'lucide-react';
 const Footer: React.FC = () => {
   return (
     <footer id="contact" className="bg-ocean-950 text-white pt-24 pb-12 rounded-t-[3rem] mt-[-3rem] relative z-20">
-      <div className="container mx-auto px-6">
+      <div className="container mx-auto px-6 max-w-[1140px]">
         <div className="grid md:grid-cols-4 gap-12 mb-16">
           <div className="col-span-1 md:col-span-1">
             <a href="#home" className="flex items-center space-x-2 text-2xl font-serif font-black tracking-tight mb-6 group">
@@ -28,7 +28,7 @@ const Footer: React.FC = () => {
           <div>
             <h4 className="text-xl font-serif font-bold mb-6 text-ocean-200">Contact Us</h4>
             <ul className="space-y-4 text-sm font-medium text-white/70">
-              <li><span className="block text-ocean-400 text-xs uppercase mb-1">Phone</span>+63-2-8772-6272 loc. 103 <br/> +63-2-7000-4768</li>
+              <li><span className="block text-ocean-400 text-xs uppercase mb-1">Phone</span>+63-2-8772-6272 loc. 103 <br /> +63-2-7000-4768</li>
               <li><span className="block text-ocean-400 text-xs uppercase mb-1">Email</span>info@sandybeachhospitality.com</li>
             </ul>
             <div className="flex space-x-4 mt-6">
@@ -38,12 +38,12 @@ const Footer: React.FC = () => {
           </div>
 
           <div>
-             <h4 className="text-xl font-serif font-bold mb-6 text-ocean-200">Newsletter</h4>
-             <p className="text-sm text-white/60 mb-4">Subscribe to our newsletter for updates.</p>
-             <form className="flex flex-col gap-2">
-               <input type="email" placeholder="Email" className="bg-white/10 border border-white/20 rounded-full px-4 py-2 text-sm text-white placeholder-white/50 focus:outline-none focus:border-ocean-400" />
-               <button className="bg-ocean-500 text-white font-bold text-xs uppercase py-2 rounded-full hover:bg-ocean-400 transition-colors">Send</button>
-             </form>
+            <h4 className="text-xl font-serif font-bold mb-6 text-ocean-200">Newsletter</h4>
+            <p className="text-sm text-white/60 mb-4">Subscribe to our newsletter for updates.</p>
+            <form className="flex flex-col gap-2">
+              <input type="email" placeholder="Email" className="bg-white/10 border border-white/20 rounded-full px-4 py-2 text-sm text-white placeholder-white/50 focus:outline-none focus:border-ocean-400" />
+              <button className="bg-ocean-500 text-white font-bold text-xs uppercase py-2 rounded-full hover:bg-ocean-400 transition-colors">Send</button>
+            </form>
           </div>
         </div>
 

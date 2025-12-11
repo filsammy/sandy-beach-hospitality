@@ -69,8 +69,8 @@ const config: Config = {
                 },
             },
             fontFamily: {
-                sans: ['var(--font-inter)', 'system-ui', 'sans-serif'],
-                serif: ['var(--font-playfair)', 'Georgia', 'serif'],
+                sans: ['var(--font-roboto)', 'system-ui', 'sans-serif'],
+                serif: ['var(--font-roboto-slab)', 'Georgia', 'serif'],
             },
         },
     },

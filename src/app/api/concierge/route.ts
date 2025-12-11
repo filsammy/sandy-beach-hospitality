@@ -53,8 +53,8 @@ export async function POST(request: NextRequest) {
         const sources = groundingChunks
             ?.filter(chunk => chunk.web?.uri && chunk.web?.title)
             .map(chunk => ({
-                uri: chunk.web.uri,
-                title: chunk.web.title
+                uri: chunk.web?.uri || '',
+                title: chunk.web?.title || ''
             }));
 
         return NextResponse.json({ text, sources });

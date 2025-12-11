@@ -59,8 +59,8 @@ export const sendMessageToConcierge = async (
     const sources = groundingChunks
       ?.filter(chunk => chunk.web?.uri && chunk.web?.title)
       .map(chunk => ({
-        uri: chunk.web.uri,
-        title: chunk.web.title
+        uri: chunk.web?.uri || '',
+        title: chunk.web?.title || ''
       }));
 
     return { text, sources };

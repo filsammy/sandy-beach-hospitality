@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
-import { inter, playfairDisplay } from "@/lib/fonts";
+import { roboto, robotoSlab } from "@/lib/fonts";
 import "./globals.css";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+import AIConcierge from "@/components/AIConcierge";
 
 export const metadata: Metadata = {
     title: "Sandy Beach Hospitality | Canvas, Strand, Spin",
@@ -14,8 +17,13 @@ export default function RootLayout({
     children: React.ReactNode;
 }>) {
     return (
-        <html lang="en" className={`${inter.variable} ${playfairDisplay.variable}`}>
-            <body className="font-sans antialiased">{children}</body>
+        <html lang="en" className={`${roboto.variable} ${robotoSlab.variable}`}>
+            <body className="font-sans antialiased relative">
+                <Navbar />
+                {children}
+                <Footer />
+                <AIConcierge />
+            </body>
         </html>
     );
 }

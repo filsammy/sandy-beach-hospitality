@@ -1,3 +1,5 @@
+'use client';
+
 import React, { useState, useRef, useEffect } from 'react';
 import { Send, Bot, X, Sparkles, MessageCircle } from 'lucide-react';
 import { ChatMessage, ConciergeState } from '@/lib/types';

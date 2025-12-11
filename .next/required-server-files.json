@@ -69,6 +69,14 @@
         },
         {
           "protocol": "https",
+          "hostname": "www.sandybeachhospitality.com"
+        },
+        {
+          "protocol": "https",
+          "hostname": "picsum.photos"
+        },
+        {
+          "protocol": "https",
           "hostname": "**"
         }
       ],
@@ -108,7 +116,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "C:\\Users\\jayr\\OneDrive\\Desktop\\hotel\\sandybeach",
+    "outputFileTracingRoot": "C:\\Users\\jayr\\OneDrive\\Desktop\\sandybeach\\sandybeach",
     "allowedDevOrigins": [
       "http://192.168.0.7:56572"
     ],
@@ -301,11 +309,11 @@
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.mjs",
     "turbopack": {
-      "root": "C:\\Users\\jayr\\OneDrive\\Desktop\\hotel\\sandybeach"
+      "root": "C:\\Users\\jayr\\OneDrive\\Desktop\\sandybeach\\sandybeach"
     },
     "distDirRoot": ".next"
   },
-  "appDir": "C:\\Users\\jayr\\OneDrive\\Desktop\\hotel\\sandybeach",
+  "appDir": "C:\\Users\\jayr\\OneDrive\\Desktop\\sandybeach\\sandybeach",
   "relativeAppDir": "",
   "files": [
     ".next\\routes-manifest.json",

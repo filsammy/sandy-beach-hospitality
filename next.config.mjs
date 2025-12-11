@@ -8,7 +8,15 @@ const nextConfig = {
             },
             {
                 protocol: 'https',
-                hostname: '**',
+                hostname: 'www.sandybeachhospitality.com',
+            },
+            {
+                protocol: 'https',
+                hostname: 'picsum.photos',
+            },
+            {
+                protocol: 'https',
+                hostname: '**', // Keep wildcard as backup if needed, or remove if confident
             },
         ],
     },
