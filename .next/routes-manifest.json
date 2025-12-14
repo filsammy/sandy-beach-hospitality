@@ -40,10 +40,10 @@
       "namedRegex": "^/_not\\-found(?:/)?$"
     },
     {
-      "page": "/api/concierge",
-      "regex": "^/api/concierge(?:/)?$",
+      "page": "/favicon.ico",
+      "regex": "^/favicon\\.ico(?:/)?$",
       "routeKeys": {},
-      "namedRegex": "^/api/concierge(?:/)?$"
+      "namedRegex": "^/favicon\\.ico(?:/)?$"
     }
   ],
   "dataRoutes": [],

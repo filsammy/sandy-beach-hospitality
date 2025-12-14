@@ -1,0 +1,492 @@
+Uri: https://www.googletagmanager.com/gtag/js?id=GT-MQRT7HKW
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\gtag\js
+Content Type: application/javascript
+
+Uri: https://www.sandybeachhospitality.com/
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\index.htm
+Content Type: text/html
+
+Uri: https://www.sandybeachhospitality.com/comments/feed/
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\comments\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://www.sandybeachhospitality.com/feed/
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/cookie-law-info/lite/frontend/js/script.min.js?ver=3.3.4
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\cookie-law-info\lite\frontend\js\script.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor-pro/assets/css/modules/motion-fx.min.css?ver=3.31.2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor-pro\assets\css\modules\motion-fx.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor-pro/assets/css/modules/sticky.min.css?ver=3.31.2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor-pro\assets\css\modules\sticky.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor-pro/assets/css/widget-form.min.css?ver=3.31.2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor-pro\assets\css\widget-form.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor-pro/assets/css/widget-posts.min.css?ver=3.31.2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor-pro\assets\css\widget-posts.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=3.31.2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor-pro\assets\js\elements-handlers.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=3.31.2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor-pro\assets\js\frontend.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.31.2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor-pro\assets\js\webpack-pro.runtime.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor-pro\assets\lib\smartmenus\jquery.smartmenus.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=3.31.2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor-pro\assets\lib\sticky\jquery.sticky.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=3.31.3
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\css\conditionals\e-swiper.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=3.31.3
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\css\widget-divider.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=3.31.3
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\css\widget-heading.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=3.31.3
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\css\widget-image.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.31.3
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\css\widget-social-icons.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=3.31.3
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\css\widget-spacer.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.31.3
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\js\frontend-modules.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.31.3
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\js\frontend.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.31.3
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\js\webpack.runtime.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/animations/styles/fadeInDown.min.css?ver=3.31.3
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\animations\styles\fadeInDown.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/animations/styles/fadeInUp.min.css?ver=3.31.3
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\animations\styles\fadeInUp.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/animations/styles/rotateIn.min.css?ver=3.31.3
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\animations\styles\rotateIn.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/animations/styles/slideInLeft.min.css?ver=3.31.3
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\animations\styles\slideInLeft.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/animations/styles/slideInRight.min.css?ver=3.31.3
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\animations\styles\slideInRight.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/animations/styles/zoomInRight.min.css?ver=3.31.3
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\animations\styles\zoomInRight.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.43.0
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\eicons\css\elementor-icons.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.eot?5.43.0
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\eicons\fonts\eicons.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.svg?5.43.0
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\eicons\fonts\eicons.svg
+Content Type: image/svg+xml
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.ttf?5.43.0
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\eicons\fonts\eicons.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff2?5.43.0
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\eicons\fonts\eicons.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/eicons/fonts/eicons.woff?5.43.0
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\eicons\fonts\eicons.woff
+Content Type: application/font-woff
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.min.css?ver=5.15.3
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\font-awesome\css\brands.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.min.css?ver=5.15.3
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\font-awesome\css\fontawesome.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.min.css?ver=5.15.3
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\font-awesome\css\solid.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.eot
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-brands-400.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.eot?
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-brands-400-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.svg
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-brands-400.svg
+Content Type: image/svg+xml
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.ttf
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-brands-400.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-brands-400.woff
+Content Type: application/font-woff
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-brands-400.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.eot
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-solid-900.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.eot?
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-solid-900-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.svg
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-solid-900.svg
+Content Type: image/svg+xml
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.ttf
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-solid-900.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-solid-900.woff
+Content Type: application/font-woff
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\font-awesome\webfonts\fa-solid-900.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\swiper\v8\css\swiper.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\elementor\assets\lib\swiper\v8\swiper.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/feeds-for-tiktok/vendor/smashballoon/customizer/sb-common/sb-customizer/build/static/css/tikTokFeed.css?ver=6.9
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\feeds-for-tiktok\vendor\smashballoon\customizer\sb-common\sb-customizer\build\static\css\tikTokFeed.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/feeds-for-tiktok/vendor/smashballoon/customizer/sb-common/sb-customizer/build/static/js/tikTokFeed.js?ver=1.1.1
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\feeds-for-tiktok\vendor\smashballoon\customizer\sb-common\sb-customizer\build\static\js\tikTokFeed.js
+Content Type: application/x-javascript
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/instagram-feed/css/sbi-styles.min.css?ver=6.9.1
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\instagram-feed\css\sbi-styles.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/instagram-feed/img/sbi-sprite.png
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\instagram-feed\img\sbi-sprite.png
+Content Type: image/png
+
+Uri: https://www.sandybeachhospitality.com/wp-content/plugins/wp-smushit/app/assets/js/smush-lazy-load.min.js?ver=3.20.0
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\plugins\wp-smushit\app\assets\js\smush-lazy-load.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.sandybeachhospitality.com/wp-content/themes/hello-elementor/assets/js/hello-frontend.min.js?ver=3.1.1
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\themes\hello-elementor\assets\js\hello-frontend.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.sandybeachhospitality.com/wp-content/themes/hello-elementor/header-footer.min.css?ver=3.1.1
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\themes\hello-elementor\header-footer.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/themes/hello-elementor/style.min.css?ver=3.1.1
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\themes\hello-elementor\style.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/themes/hello-elementor/theme.min.css?ver=3.1.1
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\themes\hello-elementor\theme.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/2022/09/sbh-logo-black-1024x724.png
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\2022\09\sbh-logo-black-1024x724.png
+Content Type: image/png
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/2022/09/sbh-logo-black-1536x1086.png
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\2022\09\sbh-logo-black-1536x1086.png
+Content Type: image/png
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/2022/09/sbh-logo-black-2048x1448.png
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\2022\09\sbh-logo-black-2048x1448.png
+Content Type: image/png
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/2022/09/sbh-logo-black-300x212.png
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\2022\09\sbh-logo-black-300x212.png
+Content Type: image/png
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/2022/09/sbh-logo-black-768x543.png
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\2022\09\sbh-logo-black-768x543.png
+Content Type: image/png
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/2022/09/sbh-logo-black-scaled.png
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\2022\09\sbh-logo-black-scaled.png
+Content Type: image/png
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/2024/02/FontsFree-Net-Roca-Two-Bold.ttf
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\2024\02\FontsFree-Net-Roca-Two-Bold.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/2024/02/FontsFree-Net-Roca-Two-Bold.woff
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\2024\02\FontsFree-Net-Roca-Two-Bold.woff
+Content Type: application/font-woff
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/2024/09/canvas-1.png
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\2024\09\canvas-1.png
+Content Type: image/png
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/2024/09/EVENTS-03.webp
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\2024\09\EVENTS-03.webp
+Content Type: image/webp
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/2024/09/Mobile-Collage-02_edited.webp
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\2024\09\Mobile-Collage-02_edited.webp
+Content Type: image/webp
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/2024/09/sandy-beach-hospitality-bg.png
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\2024\09\sandy-beach-hospitality-bg.png
+Content Type: image/png
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/2024/09/sandy-beach-hospitality-mark-logo-150x150.png
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\2024\09\sandy-beach-hospitality-mark-logo-150x150.png
+Content Type: image/png
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/2024/09/sandy-beach-hospitality-mark-logo-300x300.png
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\2024\09\sandy-beach-hospitality-mark-logo-300x300.png
+Content Type: image/png
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/2024/09/sandy-beach-hospitaly-collage-2.webp
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\2024\09\sandy-beach-hospitaly-collage-2.webp
+Content Type: image/webp
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/css/custom-apple-webkit.min.css?ver=1764799689
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\css\custom-apple-webkit.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/css/custom-frontend.min.css?ver=1764799689
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\css\custom-frontend.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/css/custom-pro-widget-nav-menu.min.css?ver=1764799689
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\css\custom-pro-widget-nav-menu.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/css/custom-widget-icon-box.min.css?ver=1764799689
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\css\custom-widget-icon-box.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/css/custom-widget-image-box.min.css?ver=1764799689
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\css\custom-widget-image-box.min.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/css/post-415.css?ver=1764799690
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\css\post-415.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/css/post-424.css?ver=1764799690
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\css\post-424.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/css/post-429.css?ver=1764799690
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\css\post-429.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/css/post-8.css?ver=1764799689
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\css\post-8.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/css/roboto.css?ver=1745306781
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\css\roboto.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/css/robotoslab.css?ver=1745306839
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\css\robotoslab.css
+Content Type: text/css
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-content\uploads\elementor\google-fonts\fonts\robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2
+Content Type: font/woff2
+
+Uri: https://www.sandybeachhospitality.com/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-includes\js\dist\hooks.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.sandybeachhospitality.com/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-includes\js\dist\i18n.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.sandybeachhospitality.com/wp-includes/js/imagesloaded.min.js?ver=5.0.0
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-includes\js\imagesloaded.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.sandybeachhospitality.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-includes\js\jquery\jquery-migrate.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.sandybeachhospitality.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-includes\js\jquery\jquery.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.sandybeachhospitality.com/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-includes\js\jquery\ui\core.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.sandybeachhospitality.com/wp-json/
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-json\index.htm
+Content Type: application/json
+
+Uri: https://www.sandybeachhospitality.com/wp-json/oembed/1.0/embed?url=https:%2F%2Fwww.sandybeachhospitality.com%2F
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-json\oembed\1.0\embed
+Content Type: application/json
+
+Uri: https://www.sandybeachhospitality.com/wp-json/oembed/1.0/embed?url=https:%2F%2Fwww.sandybeachhospitality.com%2F&format=xml
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-json\oembed\1.0\embed-1
+Content Type: text/xml
+
+Uri: https://www.sandybeachhospitality.com/wp-json/wp/v2/pages/415
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\wp-json\wp\v2\pages\415
+Content Type: application/json
+
+Uri: https://www.sandybeachhospitality.com/xmlrpc.php?rsd
+File Name: C:\Users\jayr\OneDrive\Desktop\copyweb\www.sandybeachhospitality.com\xmlrpc.php
+Content Type: text/xml
+

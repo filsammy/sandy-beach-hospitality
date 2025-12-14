@@ -1,29 +1,52 @@
 import type { Metadata } from "next";
-import { roboto, robotoSlab } from "@/lib/fonts";
+import localFont from "next/font/local";
+import { Roboto, Roboto_Slab } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
-import AIConcierge from "@/components/AIConcierge";
+
+const robaTwo = localFont({
+  src: [
+    {
+      path: "../../public/fonts/RocaTwo-Bold.woff",
+      weight: "700",
+      style: "normal",
+    },
+  ],
+  variable: "--font-roca",
+});
+
+const roboto = Roboto({
+  subsets: ["latin"],
+  weight: ["400", "500", "700"],
+  variable: "--font-roboto",
+});
+
+const robotoSlab = Roboto_Slab({
+  subsets: ["latin"],
+  variable: "--font-roboto-slab",
+});
 
 export const metadata: Metadata = {
-    title: "Sandy Beach Hospitality | Experience state-of-the-art facilities",
-    description: "Experience state-of-the-art facilities and world-class personalized service. Your go-to hospitality crew in the Philippines.",
-    keywords: ["Philippines hotels", "Boracay resort", "El Nido hostel", "Puerto Princesa hotel", "Sandy Beach Hospitality"],
+  title: "Experience state-of-the art facilities and world class personalized service at Sandy Beach Hospitality",
+  description: "We’re your go-to-hospitality crew based right here in the Philippines. Each of our concepts are unique.",
 };
 
+import { Header } from "@/components/layout/header";
+import { Footer } from "@/components/layout/footer";
+
 export default function RootLayout({
-    children,
+  children,
 }: Readonly<{
-    children: React.ReactNode;
+  children: React.ReactNode;
 }>) {
-    return (
-        <html lang="en" className={`${roboto.variable} ${robotoSlab.variable}`}>
-            <body className="font-sans antialiased relative">
-                <Navbar />
-                {children}
-                <Footer />
-                <AIConcierge />
-            </body>
-        </html>
-    );
+  return (
+    <html lang="en">
+      <body
+        className={`${robaTwo.variable} ${roboto.variable} ${robotoSlab.variable} antialiased min-h-screen flex flex-col font-sans`}
+      >
+        <Header />
+        <main className="flex-1">{children}</main>
+        <Footer />
+      </body>
+    </html>
+  );
 }

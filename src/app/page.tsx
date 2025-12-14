@@ -1,34 +1,25 @@
-import React from 'react';
-import Hero from '@/components/Hero';
-import { AboutSection } from '@/components/blocks/AboutSection';
-import { BrandsSection } from '@/components/blocks/BrandsSection';
-import { DiningSection } from '@/components/blocks/DiningSection';
-import { FeaturesSection } from '@/components/blocks/FeaturesSection';
-import { EventsSection } from '@/components/blocks/EventsSection';
-import { CareersSection } from '@/components/blocks/CareersSection';
-import { ContactSection } from '@/components/blocks/ContactSection';
+import { Hero } from "@/components/sections/hero";
+import { AboutUs } from "@/components/sections/about-us";
+import { Brands } from "@/components/sections/brands";
+import { EatDrink } from "@/components/sections/eat-drink";
+import { TravellersChoice } from "@/components/sections/travellers-choice";
+import { Features } from "@/components/sections/features";
+import { Events } from "@/components/sections/events";
+import { Careers } from "@/components/sections/careers";
+import { SocialFeed } from "@/components/sections/social-feed";
 
 export default function Home() {
-    return (
-        <div className="min-h-screen font-sans text-slate-800 selection:bg-ocean-200 selection:text-ocean-900 relative">
-            <main className="relative z-10 bg-white">
-                <Hero />
-
-                <AboutSection />
-
-                <BrandsSection />
-
-                {/* Experiences Section */}
-                <DiningSection />
-
-                <FeaturesSection />
-
-                <EventsSection />
-
-                <CareersSection />
-
-                <ContactSection />
-            </main>
-        </div>
-    );
+  return (
+    <main className="flex min-h-screen flex-col items-center justify-between">
+      <Hero />
+      <AboutUs />
+      <Brands />
+      <EatDrink />
+      <TravellersChoice />
+      <Features />
+      <Events />
+      <Careers />
+      <SocialFeed />
+    </main>
+  );
 }

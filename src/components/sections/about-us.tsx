@@ -1,0 +1,42 @@
+"use client";
+
+import Image from "next/image";
+
+export function AboutUs() {
+    return (
+        <section className="relative w-full overflow-hidden bg-white py-16 sm:py-24" id="about-us">
+            {/* Decorative Plane Trace */}
+            <div className="absolute left-0 top-0 z-0 h-48 w-48 opacity-20 sm:h-64 sm:w-64">
+                <Image
+                    src="/images/plane-trace.png"
+                    alt="Decorative plane trace"
+                    fill
+                    className="object-contain"
+                    aria-hidden="true"
+                />
+            </div>
+
+            <div className="container relative z-10 px-4 sm:px-6 lg:px-8">
+                <div className="mx-auto flex max-w-7xl flex-col gap-12 lg:flex-row lg:items-center lg:gap-16">
+                    {/* Header */}
+                    <div className="flex-1 text-center lg:text-left">
+                        <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl md:text-5xl">
+                            About Us
+                        </h2>
+                    </div>
+
+                    {/* Content */}
+                    <div className="flex-1 text-center lg:text-left">
+                        <p className="text-lg leading-relaxed text-gray-700 sm:text-xl">
+                            We’re your go-to-hospitality crew based right here in the Philippines.
+                            Each of our concepts are unique. We want them to be as awesome as the
+                            beach itself—earthy, delightful, and one-of-a-kind. Picture
+                            interesting spaces, epic experiences, and our signature warm
+                            hospitality welcoming you in.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    );
+}

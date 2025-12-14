@@ -52,6 +52,36 @@
         "x-next-revalidate-tag-token"
       ]
     },
+    "/favicon.ico": {
+      "initialHeaders": {
+        "cache-control": "public, max-age=0, must-revalidate",
+        "content-type": "image/x-icon",
+        "x-next-cache-tags": "_N_T_/layout,_N_T_/favicon.ico/layout,_N_T_/favicon.ico/route,_N_T_/favicon.ico"
+      },
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/favicon.ico",
+      "dataRoute": null,
+      "prefetchDataRoute": null,
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
+    },
     "/": {
       "experimentalBypassFor": [
         {
@@ -81,8 +111,8 @@
   "dynamicRoutes": {},
   "notFoundRoutes": [],
   "preview": {
-    "previewModeId": "504a43e4bc4e747c92f807bdaa24a2a1",
-    "previewModeSigningKey": "a7d9a363491c7e0791859aa407071556a43c62af724e6ec9a8f4f650812a9332",
-    "previewModeEncryptionKey": "f0ac15d596fd742ca7d4d13776a121172a5e677044612b6d83a2abcccc0c6973"
+    "previewModeId": "e12f43d385e4572593f2a3a7c4b41586",
+    "previewModeSigningKey": "d8baaab2327190b0e9045636e06f6dae20617b45fed0126da79a7ec8df6a9ddd",
+    "previewModeEncryptionKey": "6f4708b35c361404772b6c99f9bbd474d3f3ee5b0146c8d644252dbc9da56eda"
   }
 }

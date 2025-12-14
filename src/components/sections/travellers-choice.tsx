@@ -1,0 +1,79 @@
+"use client";
+
+import Image from "next/image";
+import Link from "next/link";
+import { cn } from "@/lib/utils";
+
+const AWARDS = [
+    {
+        name: "Spin Designer Hostel",
+        year: "2025",
+        image: "/images/awards/2025.webp",
+        link: "https://www.tripadvisor.com/Hotel_Review-g294256-d8434211-Reviews-Spin_Designer_Hostel-El_Nido_Palawan_Island_Palawan_Province_Mimaropa.html",
+    },
+    {
+        name: "Spin Designer Hostel",
+        year: "2024",
+        image: "/images/awards/2024.webp",
+        link: "https://www.tripadvisor.com/Hotel_Review-g294256-d8434211-Reviews-Spin_Designer_Hostel-El_Nido_Palawan_Island_Palawan_Province_Mimaropa.html",
+    },
+    {
+        name: "Canvas Boutique Hotel",
+        year: "2024",
+        image: "/images/awards/2024.webp",
+        link: "https://www.tripadvisor.com/Hotel_Review-g294257-d8778352-Reviews-Canvas_Boutique_Hotel-Puerto_Princesa_Palawan_Island_Palawan_Province_Mimaropa.html",
+    },
+    {
+        name: "The Strand Boutique Resort",
+        year: "2024",
+        image: "/images/awards/2024.webp",
+        link: "https://www.tripadvisor.com/Hotel_Review-g25412148-d652499-Reviews-The_Strand_Boutique_Resort-Balabag_Boracay_Malay_Aklan_Province_Panay_Island_Visayas.html",
+    },
+];
+
+export function TravellersChoice() {
+    return (
+        <section className="relative w-full overflow-hidden bg-gray-50 py-16 sm:py-24">
+            <div className="container relative z-10 px-4 sm:px-6 lg:px-8">
+                <div className="mb-12 text-center">
+                    <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl md:text-5xl">
+                        Traveller&apos;s Choice
+                    </h2>
+                </div>
+
+                <div className="mx-auto grid max-w-7xl grid-cols-2 gap-8 sm:grid-cols-4">
+                    {AWARDS.map((award, index) => (
+                        <div
+                            key={`${award.name}-${index}`}
+                            className="flex flex-col items-center"
+                        >
+                            <Link href={award.link} target="_blank" className="relative block w-full aspect-[255/300] max-w-[200px] overflow-hidden rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+                                <Image
+                                    src={award.image}
+                                    alt={`${award.name} Traveller's Choice Award ${award.year}`}
+                                    fill
+                                    className="object-contain"
+                                />
+                            </Link>
+                            <h3 className="mt-4 text-center text-sm font-semibold text-gray-700">
+                                <Link href={award.link} target="_blank" className="hover:text-primary transition-colors">
+                                    {award.name}
+                                </Link>
+                            </h3>
+                        </div>
+                    ))}
+                </div>
+            </div>
+
+            {/* Decorative Plane Trace */}
+            <div className="absolute top-1/2 right-0 z-0 h-48 w-48 opacity-10 -translate-y-1/2 pointer-events-none">
+                <Image
+                    src="/images/plane-trace.png"
+                    alt="Decorative plane trace"
+                    fill
+                    className="object-contain rotate-90"
+                />
+            </div>
+        </section>
+    );
+}

@@ -15,12 +15,12 @@ const config: Config = {
                 background: "hsl(var(--background))",
                 foreground: "hsl(var(--foreground))",
                 primary: {
-                    DEFAULT: "hsl(var(--primary))",
-                    foreground: "hsl(var(--primary-foreground))",
+                    DEFAULT: "#FD883F", // Brand Orange
+                    foreground: "#FFFFFF",
                 },
                 secondary: {
-                    DEFAULT: "hsl(var(--secondary))",
-                    foreground: "hsl(var(--secondary-foreground))",
+                    DEFAULT: "#F6EFE8", // Brand Cream/Off-white
+                    foreground: "#000000",
                 },
                 destructive: {
                     DEFAULT: "hsl(var(--destructive))",
@@ -31,8 +31,8 @@ const config: Config = {
                     foreground: "hsl(var(--muted-foreground))",
                 },
                 accent: {
-                    DEFAULT: "hsl(var(--accent))",
-                    foreground: "hsl(var(--accent-foreground))",
+                    DEFAULT: "#FD883F",
+                    foreground: "#FFFFFF",
                 },
                 popover: {
                     DEFAULT: "hsl(var(--popover))",
@@ -42,6 +42,7 @@ const config: Config = {
                     DEFAULT: "hsl(var(--card))",
                     foreground: "hsl(var(--card-foreground))",
                 },
+                'brand-orange': '#FD883F',
                 ocean: {
                     50: '#f0f9ff',
                     100: '#e0f2fe',
@@ -71,6 +72,7 @@ const config: Config = {
             fontFamily: {
                 sans: ['var(--font-roboto)', 'system-ui', 'sans-serif'],
                 serif: ['var(--font-roboto-slab)', 'Georgia', 'serif'],
+                display: ['var(--font-roca)', 'serif'],
             },
         },
     },
