@@ -10,7 +10,7 @@ const BRANDS = [
         location: "Puerto Princesa, Palawan",
         image: "/images/brands/canvas-1.png",
         link: "https://canvasboutiquehotel.com/?utm_source=sbh-website",
-        color: "bg-blue-500", // Placeholder/fallback if needed, mostly image based
+        color: "bg-blue-500",
     },
     {
         name: "The Strand Boutique Resort",
@@ -54,10 +54,10 @@ export function Brands() {
                             </Link>
 
                             <div className="mt-8 flex flex-col items-center">
-                                {/* Decorative Tear - Reusing the one we have or a specific one if extracted */}
+                                {/* Decorative Tear */}
                                 <div className="relative mb-4 h-8 w-64 opacity-80">
                                     <Image
-                                        src="/images/paper-tear-2.png"
+                                        src="/images/PAPER-TEAR-2.png"
                                         alt="Decorative tear"
                                         fill
                                         className="object-contain"

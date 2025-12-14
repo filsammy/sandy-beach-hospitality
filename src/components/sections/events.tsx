@@ -1,22 +1,22 @@
 "use client";
 
+import { useState } from "react";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
+import Lightbox from "yet-another-react-lightbox";
+import "yet-another-react-lightbox/styles.css";
 
-// Using extracted images for events. The original site uses a Lightbox for some, 
-// here we will just display them grid-style for simplicity in this iteration.
 const EVENTS = [
     {
         image: "/images/events/EVENTS-02.webp",
         alt: "Event 2",
-        colSpan: "col-span-1 sm:col-span-2 lg:col-span-1", // Responsive spanning if needed
+        colSpan: "col-span-1 sm:col-span-2 lg:col-span-1",
     },
     {
         image: "/images/events/EVENTS-03.webp",
         alt: "Event 3",
         colSpan: "col-span-1 sm:col-span-2 lg:col-span-1",
     },
-    // Reusing Event 2 as per original HTML structure which repeats it or similar
     {
         image: "/images/events/EVENTS-02.webp",
         alt: "Event 2 Repeat",
@@ -25,6 +25,9 @@ const EVENTS = [
 ];
 
 export function Events() {
+    const [open, setOpen] = useState(false);
+    const [index, setIndex] = useState(0);
+
     return (
         <section className="relative w-full overflow-hidden bg-gray-50 py-16 sm:py-24" id="events">
             <div className="container relative z-10 px-4 sm:px-6 lg:px-8">
@@ -35,21 +38,37 @@ export function Events() {
                 </div>
 
                 <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-                    {EVENTS.map((event, index) => (
+                    {EVENTS.map((event, i) => (
                         <div
-                            key={index}
-                            className={cn("relative aspect-video w-full overflow-hidden rounded-lg shadow-md hover:shadow-lg transition-shadow bg-gray-200", event.colSpan)}
+                            key={i}
+                            className={cn(
+                                "relative aspect-video w-full overflow-hidden rounded-lg shadow-md hover:shadow-lg transition-shadow bg-gray-200 cursor-pointer group",
+                                event.colSpan
+                            )}
+                            onClick={() => {
+                                setIndex(i);
+                                setOpen(true);
+                            }}
                         >
                             <Image
                                 src={event.image}
                                 alt={event.alt}
                                 fill
-                                className="object-cover"
+                                className="object-cover transition-transform duration-500 group-hover:scale-105"
                             />
+                            <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300" />
                         </div>
                     ))}
                 </div>
             </div>
+
+            <Lightbox
+                open={open}
+                close={() => setOpen(false)}
+                index={index}
+                slides={EVENTS.map((e) => ({ src: e.image, alt: e.alt }))}
+            />
+
             {/* Decorative Plane Trace */}
             <div className="absolute top-1/2 left-0 z-0 h-48 w-48 opacity-10 -translate-y-1/2 pointer-events-none hidden md:block">
                 <Image

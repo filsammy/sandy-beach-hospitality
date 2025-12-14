@@ -7,19 +7,19 @@ import { cn } from "@/lib/utils";
 const EAT_DRINK = [
     {
         name: "Bar 147",
-        image: "/images/eat-drink/bar-147.png", // Verify path
+        image: "/images/eat-drink/bar-147.png",
         link: "https://www.instagram.com/bar147ph/",
-        description: "Puerto Princesa's premier speakeasy bar.", // Added description based on context usually found
+        description: "Puerto Princesa's premier speakeasy bar.",
     },
     {
         name: "Painted Table",
-        image: "/images/eat-drink/painted-table.png", // Verify path
+        image: "/images/eat-drink/painted-table.png",
         link: "https://www.instagram.com/paintedtablebycanvas/",
         description: "A culinary journey of flavors.",
     },
     {
         name: "Mahogany Lounge",
-        image: "/images/eat-drink/strand.png", // Verify path based on list_dir result
+        image: "/images/brands/strand-1.png", // Fallback to brand image as specific lounge image is missing
         link: "https://www.instagram.com/strandmahogany/",
         description: "Relaxing ambiance with exquisite drinks.",
     },
@@ -28,13 +28,13 @@ const EAT_DRINK = [
 export function EatDrink() {
     return (
         <section className="relative w-full overflow-hidden bg-white py-16 sm:py-24" id="eat-drink">
-            {/* Decorative Tear Top - placeholder if paper-tear-3 is missing */}
+            {/* Decorative Tear Top */}
             <div className="absolute top-0 left-0 z-10 w-full h-12 sm:h-24 -mt-1">
                 <Image
-                    src="/images/paper-tear-2.png" // Fallback or reuse
+                    src="/images/PAPER-TEAR-2.png"
                     alt="Decorative tear"
                     fill
-                    className="object-cover object-bottom rotate-180" // Rotate to look like top tear
+                    className="object-cover object-bottom rotate-180"
                 />
             </div>
 
@@ -51,7 +51,6 @@ export function EatDrink() {
                             key={item.name}
                             className={cn(
                                 "group relative flex flex-col items-center text-center",
-                                // Staggered layout effect similar to Brands if desired, or keep uniform
                             )}
                         >
                             <Link href={item.link} target="_blank" className="relative block w-full overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
@@ -68,7 +67,7 @@ export function EatDrink() {
                             <div className="mt-6 flex flex-col items-center">
                                 <div className="relative mb-3 h-6 w-48 opacity-70">
                                     <Image
-                                        src="/images/paper-tear-2.png"
+                                        src="/images/PAPER-TEAR-2.png"
                                         alt="Decorative tear"
                                         fill
                                         className="object-contain"
