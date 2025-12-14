@@ -48,7 +48,7 @@ export function Header() {
                 isScrolled || isMobileMenuOpen ? "bg-brand-orange shadow-md py-2 sm:py-3" : "bg-transparent py-3 sm:py-4"
             )}
         >
-            <div className="container mx-auto flex items-center justify-between px-3 sm:px-6 lg:px-8 relative">
+            <div className="container mx-auto flex items-center justify-between px-3 sm:px-6 lg:px-8">
                 {/* Desktop Navigation - Left */}
                 <nav className="hidden lg:flex items-center gap-6 xl:gap-8">
                     {navLinks.slice(0, 3).map((link) => (
@@ -66,7 +66,7 @@ export function Header() {
                 </nav>
 
                 {/* Centered Logo */}
-                <div className="flex-shrink-0 z-10">
+                <div className="flex-shrink-0">
                     <Link href="/" className={cn("block relative transition-all duration-300", isScrolled || isMobileMenuOpen ? "h-12 w-36 sm:h-14 sm:w-40" : "h-16 w-44 sm:h-20 sm:w-56")} onClick={() => setIsMobileMenuOpen(false)}>
                         <Image
                             src="/images/sbh-logo-black-scaled.png"
