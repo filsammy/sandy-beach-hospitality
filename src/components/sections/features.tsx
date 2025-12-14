@@ -46,7 +46,7 @@ export function Features() {
 
                 <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 sm:gap-8 md:grid-cols-2 lg:grid-cols-4">
                     {FEATURES.map((feature, index) => (
-                        <FadeIn key={index} delay={index * 0.1} className="group flex flex-col overflow-hidden h-full">
+                        <FadeIn key={index} delay={index * 0.1} className="group flex flex-col h-full">
                             <Link href={feature.link} target="_blank" className="relative block aspect-square w-full overflow-hidden rounded-lg bg-gray-200 hover-lift">
                                 <div className="relative w-full h-full image-overlay">
                                     <Image
@@ -58,15 +58,15 @@ export function Features() {
                                     />
                                 </div>
                             </Link>
-                            <div className="mt-3 sm:mt-4 flex flex-1 flex-col justify-between">
-                                <div>
-                                    <h3 className="text-base sm:text-lg font-bold text-gray-900 line-clamp-3 group-hover:text-brand-orange transition-colors font-roca">
-                                        <Link href={feature.link} target="_blank">
+                            <div className="mt-3 sm:mt-4 flex-1 flex flex-col justify-between">
+                                <div className="flex-1">
+                                    <h3 className="text-base sm:text-lg font-bold text-gray-900 leading-tight group-hover:text-brand-orange transition-colors font-roca">
+                                        <Link href={feature.link} target="_blank" className="block">
                                             {feature.title}
                                         </Link>
                                     </h3>
                                 </div>
-                                <p className="mt-2 text-xs sm:text-sm text-gray-500 font-roboto">by: {feature.source}</p>
+                                <p className="mt-2 text-xs sm:text-sm text-gray-500 font-roboto text-left">by: {feature.source}</p>
                             </div>
                         </FadeIn>
                     ))}
