@@ -99,7 +99,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "C:\\Users\\jayr\\OneDrive\\Desktop\\sandybeach\\clone",
+    "outputFileTracingRoot": "C:\\Users\\jayr\\OneDrive\\Desktop\\sandybeach",
     "cacheComponents": false,
     "cacheLife": {
       "default": {
@@ -289,12 +289,12 @@
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.ts",
     "turbopack": {
-      "root": "C:\\Users\\jayr\\OneDrive\\Desktop\\sandybeach\\clone"
+      "root": "C:\\Users\\jayr\\OneDrive\\Desktop\\sandybeach"
     },
     "distDirRoot": ".next"
   },
-  "appDir": "C:\\Users\\jayr\\OneDrive\\Desktop\\sandybeach\\clone",
-  "relativeAppDir": "",
+  "appDir": "C:\\Users\\jayr\\OneDrive\\Desktop\\sandybeach\\sandybeach",
+  "relativeAppDir": "sandybeach",
   "files": [
     ".next\\routes-manifest.json",
     ".next\\server\\pages-manifest.json",

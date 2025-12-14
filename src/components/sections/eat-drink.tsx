@@ -48,36 +48,38 @@ export function EatDrink() {
                     </div>
                 </FadeIn>
 
-                <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 sm:gap-10 lg:grid-cols-3">
+                <div className="mx-auto grid grid-cols-1 gap-8 sm:gap-10 lg:grid-cols-3">
                     {EAT_DRINK.map((item, index) => (
-                        <FadeIn key={item.name} delay={index * 0.2}>
-                            <div
-                                className={cn(
-                                    "group relative flex flex-col items-center text-center",
-                                )}
-                            >
-                                <Link href={item.link} target="_blank" className="relative block w-full max-w-sm mx-auto overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 hover-lift">
-                                    <div className="relative aspect-[4/5] w-full image-overlay">
-                                        <Image
-                                            src={item.image}
-                                            alt={item.name}
-                                            fill
-                                            className="object-cover transition-transform duration-500 group-hover:scale-110"
-                                            sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                                        />
-                                    </div>
-                                </Link>
+                        <div key={item.name} className="w-full h-full">
+                            <FadeIn delay={index * 0.2} className="h-full">
+                                <div
+                                    className={cn(
+                                        "group relative flex flex-col items-center text-center",
+                                    )}
+                                >
+                                    <Link href={item.link} target="_blank" className="relative block w-full max-w-sm mx-auto overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 hover-lift">
+                                        <div className="relative aspect-[4/5] w-full image-overlay">
+                                            <Image
+                                                src={item.image}
+                                                alt={item.name}
+                                                fill
+                                                className="object-cover transition-transform duration-500 group-hover:scale-110"
+                                                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                                            />
+                                        </div>
+                                    </Link>
 
-                                <div className="mt-4 sm:mt-6 flex flex-col items-center">
-                                    <div className="relative mb-2 sm:mb-3 h-4 sm:h-6 w-40 sm:w-48 opacity-70 paper-tear" />
-                                    <h3 className="text-lg sm:text-xl font-bold text-gray-900 font-roca">
-                                        <Link href={item.link} target="_blank" className="hover:text-brand-orange transition-colors">
-                                            {item.name}
-                                        </Link>
-                                    </h3>
+                                    <div className="mt-4 sm:mt-6 flex flex-col items-center">
+                                        <div className="relative mb-2 sm:mb-3 h-4 sm:h-6 w-40 sm:w-48 opacity-70 paper-tear" />
+                                        <h3 className="text-lg sm:text-xl font-bold text-gray-900 font-roca">
+                                            <Link href={item.link} target="_blank" className="hover:text-brand-orange transition-colors">
+                                                {item.name}
+                                            </Link>
+                                        </h3>
+                                    </div>
                                 </div>
-                            </div>
-                        </FadeIn>
+                            </FadeIn>
+                        </div>
                     ))}
                 </div>
             </div>

@@ -21,7 +21,7 @@ const EVENTS = [
     {
         image: "/images/events/EVENTS-02.webp",
         alt: "Event 2 Repeat",
-        colSpan: "col-span-1",
+        colSpan: "col-span-1 md:col-span-2 lg:col-span-1",
     },
 ];
 
@@ -42,26 +42,29 @@ export function Events() {
 
                 <div className="mx-auto grid max-w-7xl grid-cols-1 gap-4 sm:gap-6 md:grid-cols-2 lg:grid-cols-3">
                     {EVENTS.map((event, i) => (
-                        <FadeIn key={i} delay={i * 0.2} className={cn("h-full", event.colSpan)}>
-                            <div
-                                className="relative aspect-video w-full h-full overflow-hidden rounded-lg shadow-md hover:shadow-lg transition-shadow bg-gray-200 cursor-pointer group hover-lift"
-                                onClick={() => {
-                                    setIndex(i);
-                                    setOpen(true);
-                                }}
-                            >
-                                <div className="relative w-full h-full image-overlay">
-                                    <Image
-                                        src={event.image}
-                                        alt={event.alt}
-                                        fill
-                                        className="object-cover transition-transform duration-500 group-hover:scale-105"
-                                        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                                    />
-                                </div>
-                                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300" />
-                            </div>
-                        </FadeIn>
+                        <div key={i} className={cn("h-full w-full", event.colSpan)}>
+                            <FadeIn delay={i * 0.2} className="h-full">
+                                <button
+                                    type="button"
+                                    className="relative aspect-video w-full h-full overflow-hidden rounded-lg shadow-md hover:shadow-lg transition-shadow bg-gray-200 cursor-pointer group hover-lift text-left"
+                                    onClick={() => {
+                                        setIndex(i);
+                                        setOpen(true);
+                                    }}
+                                >
+                                    <div className="relative w-full h-full image-overlay">
+                                        <Image
+                                            src={event.image}
+                                            alt={event.alt}
+                                            fill
+                                            className="object-cover transition-transform duration-500 group-hover:scale-105"
+                                            sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                                        />
+                                    </div>
+                                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300" />
+                                </button>
+                            </FadeIn>
+                        </div>
                     ))}
                 </div>
             </div>

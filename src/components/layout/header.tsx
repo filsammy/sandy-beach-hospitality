@@ -51,29 +51,46 @@ export function Header() {
         >
             <div className="container mx-auto px-3 sm:px-6 lg:px-8">
                 <div className="hidden lg:flex items-center justify-between">
-                    {navLinks.map((link, index) => (
+                    {/* Left Links */}
+                    {navLinks.slice(0, 3).map((link) => (
                         <div key={link.name} className="flex-1 flex justify-center">
-                            {index === 3 ? (
-                                <Link href="/" className={cn("block relative transition-all duration-300", isScrolled || isMobileMenuOpen ? "h-12 w-36 sm:h-14 sm:w-40" : "h-16 w-44 sm:h-20 sm:w-56")} onClick={() => setIsMobileMenuOpen(false)}>
-                                    <Image
-                                        src="/images/sbh-logo-black-scaled.png"
-                                        alt="Sandy Beach Hospitality"
-                                        fill
-                                        className="object-contain"
-                                        priority
-                                    />
-                                </Link>
-                            ) : (
-                                <Link
-                                    href={link.href}
-                                    className={cn(
-                                        "nav-link text-xs xl:text-sm font-serif font-bold tracking-widest transition-colors uppercase whitespace-nowrap",
-                                        isScrolled ? "text-[#1a1a1a] hover:text-white" : "text-white hover:text-brand-orange"
-                                    )}
-                                >
-                                    {link.name}
-                                </Link>
-                            )}
+                            <Link
+                                href={link.href}
+                                className={cn(
+                                    "nav-link text-xs xl:text-sm font-serif font-bold tracking-widest transition-colors uppercase whitespace-nowrap",
+                                    isScrolled ? "text-[#1a1a1a] hover:text-white" : "text-white hover:text-brand-orange"
+                                )}
+                            >
+                                {link.name}
+                            </Link>
+                        </div>
+                    ))}
+
+                    {/* Centered Logo */}
+                    <div className="flex-1 flex justify-center">
+                        <Link href="/" className={cn("block relative transition-all duration-300", isScrolled || isMobileMenuOpen ? "h-12 w-36 sm:h-14 sm:w-40" : "h-16 w-44 sm:h-20 sm:w-56")} onClick={() => setIsMobileMenuOpen(false)}>
+                            <Image
+                                src="/images/sbh-logo-black-scaled.png"
+                                alt="Sandy Beach Hospitality"
+                                fill
+                                className="object-contain"
+                                priority
+                            />
+                        </Link>
+                    </div>
+
+                    {/* Right Links */}
+                    {navLinks.slice(3).map((link) => (
+                        <div key={link.name} className="flex-1 flex justify-center">
+                            <Link
+                                href={link.href}
+                                className={cn(
+                                    "nav-link text-xs xl:text-sm font-serif font-bold tracking-widest transition-colors uppercase whitespace-nowrap",
+                                    isScrolled ? "text-[#1a1a1a] hover:text-white" : "text-white hover:text-brand-orange"
+                                )}
+                            >
+                                {link.name}
+                            </Link>
                         </div>
                     ))}
                 </div>

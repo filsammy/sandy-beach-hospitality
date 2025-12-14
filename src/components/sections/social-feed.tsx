@@ -52,26 +52,28 @@ export function SocialFeed() {
 
                 <div className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 lg:grid-cols-4">
                     {SOCIAL_POSTS.map((post, index) => (
-                        <FadeIn key={index} delay={index * 0.1}>
-                            <Link
-                                href={post.link}
-                                target="_blank"
-                                className="group relative block aspect-[9/16] overflow-hidden rounded-xl bg-gray-200 hover-lift"
-                            >
-                                <div className="relative w-full h-full image-overlay">
-                                    <Image
-                                        src={post.image}
-                                        alt={post.alt}
-                                        fill
-                                        className="object-cover transition-transform duration-500 group-hover:scale-105"
-                                        sizes="(max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw"
-                                    />
-                                </div>
-                                <div className="absolute inset-0 bg-black/20 opacity-0 transition-opacity group-hover:opacity-100 flex items-center justify-center">
-                                    <svg className="h-8 w-8 sm:h-12 sm:w-12 text-white fill-current opacity-80" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg>
-                                </div>
-                            </Link>
-                        </FadeIn>
+                        <div key={index} className="w-full h-full">
+                            <FadeIn delay={index * 0.1} className="h-full">
+                                <Link
+                                    href={post.link}
+                                    target="_blank"
+                                    className="group relative block aspect-[9/16] overflow-hidden rounded-xl bg-gray-200 hover-lift"
+                                >
+                                    <div className="relative w-full h-full image-overlay">
+                                        <Image
+                                            src={post.image}
+                                            alt={post.alt}
+                                            fill
+                                            className="object-cover transition-transform duration-500 group-hover:scale-105"
+                                            sizes="(max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw"
+                                        />
+                                    </div>
+                                    <div className="absolute inset-0 bg-black/20 opacity-0 transition-opacity group-hover:opacity-100 flex items-center justify-center">
+                                        <svg className="h-8 w-8 sm:h-12 sm:w-12 text-white fill-current opacity-80" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg>
+                                    </div>
+                                </Link>
+                            </FadeIn>
+                        </div>
                     ))}
                 </div>
             </div>

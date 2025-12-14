@@ -1,0 +1,315 @@
+{
+    "resort": {
+        "name": "The Strand Boutique Resort",
+        "location": "Boracay, Philippines",
+        "tagline": "A sanctuary where silence speaks louder than words",
+        "description": "The Strand is an exclusive luxury boutique resort nestled in the pristine shores of Boracay. We offer a refined escape for discerning travelers seeking tranquility, elegance, and personalized service.",
+        "contact": {
+            "email": "reservations@thestrandboracay.com",
+            "phone": "+63 36 288 1234",
+            "address": "Station 1, White Beach, Boracay Island, Aklan, Philippines 5608"
+        },
+        "checkIn": "3:00 PM",
+        "checkOut": "12:00 PM",
+        "policies": {
+            "cancellation": "Free cancellation up to 7 days before arrival. Cancellations within 7 days incur a one-night charge.",
+            "children": "Children of all ages are welcome. Children under 12 stay free when using existing bedding.",
+            "pets": "We regret that pets are not permitted, with the exception of certified service animals.",
+            "smoking": "The Strand is a non-smoking property. Designated smoking areas are available in outdoor spaces."
+        }
+    },
+    "suites": [
+        {
+            "name": "Ocean View Suite",
+            "description": "A serene sanctuary with panoramic views of the Sulu Sea. Floor-to-ceiling windows frame the azure horizon.",
+            "size": "55 sqm",
+            "maxGuests": 2,
+            "bedType": "King bed",
+            "amenities": [
+                "Ocean view balcony",
+                "Rain shower",
+                "Premium bath amenities",
+                "Mini bar",
+                "Nespresso machine",
+                "Smart TV",
+                "High-speed WiFi"
+            ],
+            "priceRange": "Starting from PHP 18,000 per night",
+            "highlights": "Perfect for couples seeking a romantic retreat with sunset views"
+        },
+        {
+            "name": "Garden Terrace Suite",
+            "description": "A tranquil haven surrounded by tropical gardens. Private terrace with direct garden access.",
+            "size": "48 sqm",
+            "maxGuests": 2,
+            "bedType": "King bed",
+            "amenities": [
+                "Private garden terrace",
+                "Outdoor seating",
+                "Rain shower",
+                "Premium bath amenities",
+                "Mini bar",
+                "Smart TV",
+                "High-speed WiFi"
+            ],
+            "priceRange": "Starting from PHP 15,000 per night",
+            "highlights": "Ideal for nature lovers who appreciate lush tropical surroundings"
+        },
+        {
+            "name": "Family Beach Villa",
+            "description": "Spacious villa with direct beach access, perfect for families or groups. Two bedrooms with en-suite bathrooms.",
+            "size": "95 sqm",
+            "maxGuests": 4,
+            "bedType": "1 King bed + 2 Twin beds",
+            "amenities": [
+                "Beach access",
+                "Private plunge pool",
+                "Full kitchen",
+                "Living area",
+                "Two bathrooms",
+                "Outdoor dining area",
+                "Butler service"
+            ],
+            "priceRange": "Starting from PHP 35,000 per night",
+            "highlights": "Our most spacious accommodation with exclusive beach access"
+        },
+        {
+            "name": "Presidential Suite",
+            "description": "The pinnacle of luxury at The Strand. Expansive living spaces, panoramic ocean views, and dedicated butler service.",
+            "size": "120 sqm",
+            "maxGuests": 4,
+            "bedType": "1 King bed + 1 Queen bed",
+            "amenities": [
+                "270-degree ocean views",
+                "Private infinity pool",
+                "Jacuzzi",
+                "Full kitchen",
+                "Dining room",
+                "Living room",
+                "Study",
+                "24/7 butler",
+                "Airport transfer"
+            ],
+            "priceRange": "Starting from PHP 65,000 per night",
+            "highlights": "The ultimate expression of refined luxury with unparalleled privacy"
+        }
+    ],
+    "dining": [
+        {
+            "name": "The Verandah",
+            "cuisine": "Contemporary Filipino",
+            "description": "Our signature restaurant celebrating the finest Filipino cuisine with modern interpretations. Fresh seafood from local fishermen, organic produce from partner farms.",
+            "hours": "Breakfast: 6:30 AM - 10:30 AM | Dinner: 6:00 PM - 10:00 PM",
+            "dressCode": "Smart casual",
+            "reservations": "Recommended for dinner"
+        },
+        {
+            "name": "Azure Bar",
+            "cuisine": "Light bites and cocktails",
+            "description": "Beachfront bar offering handcrafted cocktails, fine wines, and light Mediterranean fare. Perfect for sunset watching.",
+            "hours": "4:00 PM - 12:00 AM",
+            "dressCode": "Resort casual",
+            "reservations": "Not required"
+        },
+        {
+            "name": "In-Suite Dining",
+            "cuisine": "Full menu available",
+            "description": "Enjoy our complete culinary offerings in the privacy of your suite. 24-hour service available.",
+            "hours": "24 hours",
+            "dressCode": "N/A",
+            "reservations": "Order through your butler or in-room tablet"
+        }
+    ],
+    "spa": {
+        "name": "Stillness Spa",
+        "description": "A sanctuary within a sanctuary. Our spa combines ancient Filipino healing traditions with contemporary wellness practices.",
+        "hours": "9:00 AM - 9:00 PM",
+        "treatments": [
+            {
+                "name": "Hilot Traditional Massage",
+                "duration": "90 minutes",
+                "price": "PHP 4,500",
+                "description": "Ancient Filipino healing massage using warm coconut oil and traditional techniques"
+            },
+            {
+                "name": "Ocean Renewal Facial",
+                "duration": "60 minutes",
+                "price": "PHP 3,500",
+                "description": "Rejuvenating facial using marine-derived ingredients and local botanicals"
+            },
+            {
+                "name": "Couple's Retreat",
+                "duration": "120 minutes",
+                "price": "PHP 12,000",
+                "description": "Shared spa experience including massage, facial, and champagne"
+            },
+            {
+                "name": "Wellness Journey",
+                "duration": "Half day",
+                "price": "PHP 18,000",
+                "description": "Complete wellness experience: yoga, massage, facial, healthy lunch, and meditation"
+            }
+        ],
+        "facilities": [
+            "6 treatment rooms",
+            "Steam room",
+            "Sauna",
+            "Meditation garden",
+            "Yoga pavilion",
+            "Relaxation lounge"
+        ]
+    },
+    "experiences": [
+        {
+            "name": "Sunrise Yoga",
+            "description": "Greet the day with oceanfront yoga led by our resident instructor. Suitable for all levels.",
+            "schedule": "Daily at 6:30 AM",
+            "price": "Complimentary for guests",
+            "duration": "60 minutes"
+        },
+        {
+            "name": "Island Hopping",
+            "description": "Private boat excursion to nearby islands including Crystal Cove and Crocodile Island. Snorkeling equipment and lunch included.",
+            "schedule": "Daily departures at 9:00 AM",
+            "price": "PHP 8,000 per person",
+            "duration": "6 hours"
+        },
+        {
+            "name": "Sunset Sailing",
+            "description": "Private catamaran cruise along Boracay's coastline. Champagne and canapés served as you watch the famous Boracay sunset.",
+            "schedule": "Daily at 5:00 PM",
+            "price": "PHP 15,000 per couple",
+            "duration": "2 hours"
+        },
+        {
+            "name": "Filipino Cooking Class",
+            "description": "Learn to prepare authentic Filipino dishes with our executive chef. Includes market visit and lunch.",
+            "schedule": "Tuesday, Thursday, Saturday at 10:00 AM",
+            "price": "PHP 5,500 per person",
+            "duration": "4 hours"
+        },
+        {
+            "name": "Private Beach Dinner",
+            "description": "Intimate dining experience on our private beach. Personalized menu, dedicated butler, live acoustic music.",
+            "schedule": "By arrangement",
+            "price": "Starting from PHP 25,000 per couple",
+            "duration": "2-3 hours"
+        }
+    ],
+    "amenities": {
+        "beach": {
+            "description": "Private stretch of White Beach with loungers, umbrellas, and beach butler service",
+            "features": [
+                "Beach loungers",
+                "Umbrellas",
+                "Towel service",
+                "Beach butler",
+                "Water sports equipment"
+            ]
+        },
+        "pool": {
+            "description": "Infinity pool overlooking the ocean with adjacent bar",
+            "hours": "7:00 AM - 8:00 PM",
+            "features": [
+                "Infinity edge",
+                "Poolside service",
+                "Cabanas available"
+            ]
+        },
+        "fitness": {
+            "description": "State-of-the-art fitness center with ocean views",
+            "hours": "24 hours",
+            "features": [
+                "Cardio equipment",
+                "Free weights",
+                "Personal training available",
+                "Yoga mats"
+            ]
+        },
+        "concierge": {
+            "description": "24-hour concierge service to assist with all requests",
+            "services": [
+                "Restaurant reservations",
+                "Activity bookings",
+                "Transportation",
+                "Special occasions",
+                "Local recommendations"
+            ]
+        }
+    },
+    "faq": [
+        {
+            "question": "How do I book a stay at The Strand?",
+            "answer": "We operate on a 'Request to Book' model. Simply share your preferred dates and suite preference, and our reservations team will personally reach out to confirm availability and finalize your booking."
+        },
+        {
+            "question": "Is airport transfer available?",
+            "answer": "Yes, we offer complimentary airport transfers for Presidential Suite guests. For other suites, private transfers can be arranged for PHP 3,500 per way from Caticlan Airport."
+        },
+        {
+            "question": "What is the best time to visit Boracay?",
+            "answer": "The dry season from November to May offers the best weather. December to February is peak season with perfect conditions. The shoulder months of November and May offer excellent weather with fewer crowds."
+        },
+        {
+            "question": "Do you accommodate special dietary requirements?",
+            "answer": "Absolutely. Our culinary team is experienced in accommodating vegetarian, vegan, gluten-free, and other dietary requirements. Please inform us in advance so we can prepare accordingly."
+        },
+        {
+            "question": "Is WiFi available?",
+            "answer": "Complimentary high-speed WiFi is available throughout the resort, including your suite and all public areas."
+        },
+        {
+            "question": "What activities are available for children?",
+            "answer": "We offer various family-friendly activities including sandcastle building, swimming lessons, kids' cooking classes, and supervised beach activities. Our concierge can arrange babysitting services upon request."
+        },
+        {
+            "question": "Can you arrange special celebrations?",
+            "answer": "We would be delighted to help celebrate special occasions. Whether it's a birthday, anniversary, proposal, or honeymoon, our team can arrange personalized touches, decorations, and special dining experiences."
+        },
+        {
+            "question": "What is your sustainability approach?",
+            "answer": "The Strand is committed to sustainable luxury. We use solar power for 40% of our energy, eliminate single-use plastics, source ingredients locally, and partner with local conservation efforts to protect Boracay's marine ecosystem."
+        },
+        {
+            "question": "What are the check-in and check-out times?",
+            "answer": "Check-in time is 2:00 PM and Check-out time is 12:00 PM. Late check-out after 12:00 PM will incur a fee."
+        },
+        {
+            "question": "What is your child policy?",
+            "answer": "Children 7 years old and below stay free of charge (without breakfast). Children 8 years old and above are considered adults and charged Php 800 (with breakfast)."
+        },
+        {
+            "question": "Is breakfast free for children?",
+            "answer": "Breakfast is free for children 5 years old and below. For children aged 6 to 7, the rate is Php 175 per person."
+        },
+        {
+            "question": "What is your cancellation policy?",
+            "answer": "Cancellations 16 days prior to arrival are free. Within 15 days, there is a one-night charge or 50% of total. Within 7 days or no-show, 100% of the total room charges apply. Peak periods require 31 days notice."
+        },
+        {
+            "question": "What taxes and fees are included in the rates?",
+            "answer": "All rates are inclusive of a 5% Service Charge and 12% Philippine VAT."
+        },
+        {
+            "question": "How do I navigate the website?",
+            "answer": "You can easily navigate our website by scrolling to explore different sections such as Our Story, Suites, Dining, and Experiences. The navigation bar at the top provides quick links to key areas. If you're looking for something specific, feel free to ask me, your AI assistant, and I'll guide you there."
+        }
+    ],
+    "booking": {
+        "process": "Request to Book",
+        "description": "At The Strand, we believe in personalized service from the very first interaction. Rather than transactional online booking, we invite you to submit a booking request. Our reservations team will personally contact you within 24 hours to discuss your preferences and create a tailored experience.",
+        "requiredInfo": [
+            "Preferred dates",
+            "Suite preference",
+            "Number of guests",
+            "Special requests or occasions",
+            "Contact information"
+        ],
+        "deposit": "A 50% deposit is required to confirm your reservation. The balance is due upon arrival.",
+        "paymentMethods": [
+            "Credit card",
+            "Bank transfer",
+            "PayPal"
+        ]
+    }
+}

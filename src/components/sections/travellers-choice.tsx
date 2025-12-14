@@ -44,24 +44,26 @@ export function TravellersChoice() {
                     </div>
                 </FadeIn>
 
-                <div className="mx-auto grid max-w-7xl grid-cols-2 gap-3 sm:gap-4 md:gap-6">
+                <div className="mx-auto grid grid-cols-2 gap-3 sm:gap-4 md:gap-6 lg:grid-cols-4">
                     {AWARDS.map((award, index) => (
-                        <FadeIn key={`${award.name}-${index}`} delay={index * 0.1} className="flex flex-col items-center">
-                            <Link href={award.link} target="_blank" className="relative block w-full aspect-[255/300] max-w-[140px] sm:max-w-[180px] md:max-w-[200px] overflow-hidden rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 hover-lift">
-                                <Image
-                                    src={award.image}
-                                    alt={`${award.name} Traveller's Choice Award ${award.year}`}
-                                    fill
-                                    className="object-contain"
-                                    sizes="(max-width: 768px) 40vw, (max-width: 1024px) 20vw, 15vw"
-                                />
-                            </Link>
-                            <h3 className="mt-2 sm:mt-4 text-center text-xs sm:text-sm font-semibold text-gray-700 font-roboto">
-                                <Link href={award.link} target="_blank" className="hover:text-brand-orange transition-colors">
-                                    {award.name}
+                        <div key={`${award.name}-${index}`} className="w-full h-full flex flex-col items-center">
+                            <FadeIn delay={index * 0.1} className="flex flex-col items-center w-full">
+                                <Link href={award.link} target="_blank" className="relative block w-full aspect-[255/300] max-w-[140px] sm:max-w-[180px] md:max-w-[200px] overflow-hidden rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 hover-lift">
+                                    <Image
+                                        src={award.image}
+                                        alt={`${award.name} Traveller's Choice Award ${award.year}`}
+                                        fill
+                                        className="object-contain"
+                                        sizes="(max-width: 768px) 40vw, (max-width: 1024px) 20vw, 15vw"
+                                    />
                                 </Link>
-                            </h3>
-                        </FadeIn>
+                                <h3 className="mt-2 sm:mt-4 text-center text-xs sm:text-sm font-semibold text-gray-700 font-roboto">
+                                    <Link href={award.link} target="_blank" className="hover:text-brand-orange transition-colors">
+                                        {award.name}
+                                    </Link>
+                                </h3>
+                            </FadeIn>
+                        </div>
                     ))}
                 </div>
             </div>
