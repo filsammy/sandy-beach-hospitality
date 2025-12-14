@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { Roboto, Roboto_Slab } from "next/font/google";
 import "./globals.css";
+import { Header } from "@/components/layout/header";
+import { Footer } from "@/components/layout/footer";
+import { ScrollToTop } from "@/components/ui/ScrollToTop";
 
 const robaTwo = localFont({
   src: [
@@ -30,22 +33,20 @@ export const metadata: Metadata = {
   description: "We’re your go-to-hospitality crew based right here in the Philippines. Each of our concepts are unique.",
 };
 
-import { Header } from "@/components/layout/header";
-import { Footer } from "@/components/layout/footer";
-
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className="scroll-smooth">
       <body
         className={`${robaTwo.variable} ${roboto.variable} ${robotoSlab.variable} antialiased min-h-screen flex flex-col font-sans`}
       >
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
+        <ScrollToTop />
       </body>
     </html>
   );
