@@ -48,65 +48,67 @@ export function Header() {
                 isScrolled || isMobileMenuOpen ? "bg-brand-orange shadow-md py-2 sm:py-3" : "bg-transparent py-3 sm:py-4"
             )}
         >
-            <div className="container mx-auto flex items-center justify-between px-3 sm:px-6 lg:px-8">
-                {/* Desktop Navigation - Left */}
-                <nav className="hidden lg:flex items-center gap-6 xl:gap-8">
-                    {navLinks.slice(0, 3).map((link) => (
-                        <Link
-                            key={link.name}
-                            href={link.href}
-                            className={cn(
-                                "nav-link text-xs xl:text-sm font-serif font-bold tracking-widest transition-colors uppercase whitespace-nowrap",
-                                isScrolled ? "text-[#1a1a1a] hover:text-white" : "text-white hover:text-brand-orange"
+            <div className="container mx-auto px-3 sm:px-6 lg:px-8">
+                <div className="hidden lg:flex items-center justify-between">
+                    {navLinks.map((link, index) => (
+                        <div key={link.name} className="flex-1 flex justify-center">
+                            {index === 3 ? (
+                                <Link href="/" className={cn("block relative transition-all duration-300", isScrolled || isMobileMenuOpen ? "h-12 w-36 sm:h-14 sm:w-40" : "h-16 w-44 sm:h-20 sm:w-56")} onClick={() => setIsMobileMenuOpen(false)}>
+                                    <Image
+                                        src="/images/sbh-logo-black-scaled.png"
+                                        alt="Sandy Beach Hospitality"
+                                        fill
+                                        className="object-contain"
+                                        priority
+                                    />
+                                </Link>
+                            ) : (
+                                <Link
+                                    href={link.href}
+                                    className={cn(
+                                        "nav-link text-xs xl:text-sm font-serif font-bold tracking-widest transition-colors uppercase whitespace-nowrap",
+                                        isScrolled ? "text-[#1a1a1a] hover:text-white" : "text-white hover:text-brand-orange"
+                                    )}
+                                >
+                                    {link.name}
+                                </Link>
                             )}
-                        >
-                            {link.name}
-                        </Link>
+                        </div>
                     ))}
-                </nav>
-
-                {/* Centered Logo */}
-                <div className="flex-shrink-0">
-                    <Link href="/" className={cn("block relative transition-all duration-300", isScrolled || isMobileMenuOpen ? "h-12 w-36 sm:h-14 sm:w-40" : "h-16 w-44 sm:h-20 sm:w-56")} onClick={() => setIsMobileMenuOpen(false)}>
-                        <Image
-                            src="/images/sbh-logo-black-scaled.png"
-                            alt="Sandy Beach Hospitality"
-                            fill
-                            className="object-contain"
-                            priority
-                        />
-                    </Link>
                 </div>
 
-                {/* Desktop Navigation - Right */}
-                <nav className="hidden lg:flex items-center gap-6 xl:gap-8">
-                    {navLinks.slice(3).map((link) => (
-                        <Link
-                            key={link.name}
-                            href={link.href}
-                            className={cn(
-                                "nav-link text-xs xl:text-sm font-serif font-bold tracking-widest transition-colors uppercase whitespace-nowrap",
-                                isScrolled ? "text-[#1a1a1a] hover:text-white" : "text-white hover:text-brand-orange"
-                            )}
+                {/* Mobile Layout */}
+                <div className="lg:flex items-center justify-between">
+                    {/* Mobile Menu Button */}
+                    <div className="lg:hidden z-20">
+                        <button
+                            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+                            className={cn("p-2 transition-colors", isScrolled || isMobileMenuOpen ? "text-[#1a1a1a]" : "text-white")}
+                            aria-label="Toggle menu"
                         >
-                            {link.name}
-                        </Link>
-                    ))}
-                </nav>
+                            {isMobileMenuOpen ? (
+                                <X className="h-6 w-6 sm:h-8 sm:w-8" />
+                            ) : (
+                                <Menu className="h-6 w-6 sm:h-8 sm:w-8" />
+                            )}
+                        </button>
+                    </div>
 
-                {/* Mobile Menu Button */}
-                <div className="lg:hidden z-20">
-                    <button
-                        onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-                        className={cn("p-2 transition-colors", isScrolled || isMobileMenuOpen ? "text-[#1a1a1a]" : "text-white")}
-                        aria-label="Toggle menu"
-                    >
-                        {isMobileMenuOpen ? (
-                            <X className="h-6 w-6 sm:h-8 sm:w-8" />
-                        ) : (
-                            <Menu className="h-6 w-6 sm:h-8 sm:w-8" />
-                        )}
-                    </button>
+                    {/* Mobile Logo */}
+                    <div className="flex-shrink-0 lg:hidden">
+                        <Link href="/" className={cn("block relative transition-all duration-300", isScrolled || isMobileMenuOpen ? "h-12 w-36 sm:h-14 sm:w-40" : "h-16 w-44 sm:h-20 sm:w-56")} onClick={() => setIsMobileMenuOpen(false)}>
+                            <Image
+                                src="/images/sbh-logo-black-scaled.png"
+                                alt="Sandy Beach Hospitality"
+                                fill
+                                className="object-contain"
+                                priority
+                            />
+                        </Link>
+                    </div>
+
+                    {/* Empty div for balance on mobile */}
+                    <div className="lg:hidden w-10"></div>
                 </div>
             </div>
 
