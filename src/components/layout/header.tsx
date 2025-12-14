@@ -48,9 +48,9 @@ export function Header() {
                 isScrolled || isMobileMenuOpen ? "bg-brand-orange shadow-md py-2 sm:py-3" : "bg-transparent py-3 sm:py-4"
             )}
         >
-            <div className="container mx-auto flex items-center justify-center px-3 sm:px-6 lg:px-8 relative">
+            <div className="container mx-auto flex items-center justify-between px-3 sm:px-6 lg:px-8 relative">
                 {/* Desktop Navigation - Left */}
-                <nav className="hidden lg:flex items-center gap-6 xl:gap-12 absolute left-1/2 -translate-x-[280px] xl:-translate-x-[360px]">
+                <nav className="hidden lg:flex items-center gap-6 xl:gap-8">
                     {navLinks.slice(0, 3).map((link) => (
                         <Link
                             key={link.name}
@@ -79,7 +79,7 @@ export function Header() {
                 </div>
 
                 {/* Desktop Navigation - Right */}
-                <nav className="hidden lg:flex items-center gap-6 xl:gap-12 absolute right-1/2 translate-x-[280px] xl:translate-x-[360px]">
+                <nav className="hidden lg:flex items-center gap-6 xl:gap-8">
                     {navLinks.slice(3).map((link) => (
                         <Link
                             key={link.name}
@@ -95,7 +95,7 @@ export function Header() {
                 </nav>
 
                 {/* Mobile Menu Button */}
-                <div className="lg:hidden absolute right-3 sm:right-6 z-20">
+                <div className="lg:hidden z-20">
                     <button
                         onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                         className={cn("p-2 transition-colors", isScrolled || isMobileMenuOpen ? "text-[#1a1a1a]" : "text-white")}
