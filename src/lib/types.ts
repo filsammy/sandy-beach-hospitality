@@ -20,6 +20,7 @@ export interface PressFeature {
     title: string;
     source: string;
     image: string;
+    url?: string;
 }
 
 export interface ChatMessage {

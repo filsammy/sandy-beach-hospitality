@@ -50,18 +50,11 @@ const Hero: React.FC = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.7, duration: 0.8 }}
-          className="text-4xl md:text-6xl lg:text-7xl font-serif font-black mb-6 leading-tight drop-shadow-xl"
+          className="text-3xl md:text-5xl lg:text-6xl font-serif font-black mb-6 leading-tight drop-shadow-xl"
         >
-          Experience and Comfort <br /> <span className="italic text-ocean-300">Redefined</span>
+          Experience state-of-the-art facilities <br />
+          and world-class personalized service.
         </motion.h1>
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.9, duration: 0.8 }}
-          className="text-lg md:text-xl font-medium text-sand-50 mb-10 max-w-2xl mx-auto drop-shadow-md"
-        >
-          Crafted Just for You. Good times. Great Destinations.
-        </motion.p>
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}

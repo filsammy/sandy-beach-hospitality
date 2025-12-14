@@ -1,5 +1,6 @@
 import React from 'react';
 import { Palmtree, Instagram, Facebook } from 'lucide-react';
+import { CONTACT_INFO, ADDRESS, SOCIAL_LINKS } from '@/lib/constants';
 
 const Footer: React.FC = () => {
   return (
@@ -11,39 +12,29 @@ const Footer: React.FC = () => {
               <Palmtree size={28} className="text-ocean-500 group-hover:rotate-12 transition-transform" />
               <span>Sandy Beach</span>
             </a>
-            <p className="text-white/70 text-sm leading-relaxed font-medium">
-              Experience state-of-the art facilities and world class personalized service at Sandy Beach Hospitality.
+            <p className="text-white/70 text-sm leading-relaxed font-medium mb-4">
+              Experience state-of-the-art facilities and world-class personalized service.
             </p>
           </div>
 
           <div>
-            <h4 className="text-xl font-serif font-bold mb-6 text-ocean-200">The Spots</h4>
-            <ul className="space-y-4 text-sm font-medium text-white/70">
-              <li><a href="#canvas-boutique-hotel" className="hover:text-ocean-400 transition-colors">Canvas Boutique Hotel</a></li>
-              <li><a href="#the-strand-boutique-resort" className="hover:text-ocean-400 transition-colors">The Strand Boutique Resort</a></li>
-              <li><a href="#spin-designer-hostel" className="hover:text-ocean-400 transition-colors">Spin Designer Hostel</a></li>
-            </ul>
+            <h4 className="text-xl font-serif font-bold mb-6 text-ocean-200">Address</h4>
+            <p className="text-white/70 text-sm leading-relaxed">
+              {ADDRESS.line1}<br />
+              {ADDRESS.line2}
+            </p>
           </div>
 
           <div>
             <h4 className="text-xl font-serif font-bold mb-6 text-ocean-200">Contact Us</h4>
             <ul className="space-y-4 text-sm font-medium text-white/70">
-              <li><span className="block text-ocean-400 text-xs uppercase mb-1">Phone</span>+63-2-8772-6272 loc. 103 <br /> +63-2-7000-4768</li>
-              <li><span className="block text-ocean-400 text-xs uppercase mb-1">Email</span>info@sandybeachhospitality.com</li>
+              <li><span className="block text-ocean-400 text-xs uppercase mb-1">Phone</span>{CONTACT_INFO.phone.map(p => <div key={p}>{p}</div>)}</li>
+              <li><span className="block text-ocean-400 text-xs uppercase mb-1">Email</span>{CONTACT_INFO.email}</li>
             </ul>
             <div className="flex space-x-4 mt-6">
-              <a href="https://www.facebook.com/profile.php?id=61561543921265" target="_blank" rel="noopener noreferrer" className="bg-white/10 p-2 rounded-full hover:bg-white/20 transition-colors text-white"><Facebook size={20} /></a>
-              <a href="https://www.instagram.com/sbhph/" target="_blank" rel="noopener noreferrer" className="bg-white/10 p-2 rounded-full hover:bg-white/20 transition-colors text-white"><Instagram size={20} /></a>
+              <a href={SOCIAL_LINKS.facebook} target="_blank" rel="noopener noreferrer" className="bg-white/10 p-2 rounded-full hover:bg-white/20 transition-colors text-white"><Facebook size={20} /></a>
+              <a href={SOCIAL_LINKS.instagram} target="_blank" rel="noopener noreferrer" className="bg-white/10 p-2 rounded-full hover:bg-white/20 transition-colors text-white"><Instagram size={20} /></a>
             </div>
-          </div>
-
-          <div>
-            <h4 className="text-xl font-serif font-bold mb-6 text-ocean-200">Newsletter</h4>
-            <p className="text-sm text-white/60 mb-4">Subscribe to our newsletter for updates.</p>
-            <form className="flex flex-col gap-2">
-              <input type="email" placeholder="Email" className="bg-white/10 border border-white/20 rounded-full px-4 py-2 text-sm text-white placeholder-white/50 focus:outline-none focus:border-ocean-400" />
-              <button className="bg-ocean-500 text-white font-bold text-xs uppercase py-2 rounded-full hover:bg-ocean-400 transition-colors">Send</button>
-            </form>
           </div>
         </div>
 

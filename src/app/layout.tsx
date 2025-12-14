@@ -6,9 +6,9 @@ import Footer from "@/components/Footer";
 import AIConcierge from "@/components/AIConcierge";
 
 export const metadata: Metadata = {
-    title: "Sandy Beach Hospitality | Canvas, Strand, Spin",
-    description: "Your go-to hospitality crew in the Philippines. Unique concepts across Puerto Princesa, Boracay, and El Nido.",
-    keywords: ["Philippines hotels", "Boracay resort", "El Nido hostel", "Puerto Princesa hotel"],
+    title: "Sandy Beach Hospitality | Experience state-of-the-art facilities",
+    description: "Experience state-of-the-art facilities and world-class personalized service. Your go-to hospitality crew in the Philippines.",
+    keywords: ["Philippines hotels", "Boracay resort", "El Nido hostel", "Puerto Princesa hotel", "Sandy Beach Hospitality"],
 };
 
 export default function RootLayout({

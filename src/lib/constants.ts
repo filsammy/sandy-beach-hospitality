@@ -95,22 +95,26 @@ export const PRESS_FEATURES: PressFeature[] = [
     {
         title: "The 10 Coolest Co-Working Spaces in the Philippines",
         source: "thedigitalnomad.asia",
-        image: "/images/1.jpg"
+        image: "/images/1.jpg",
+        url: "#"
     },
     {
         title: "Looking for a Secluded Private Island Resort in Boracay?",
         source: "proudlyfilipino.com",
-        image: "/images/2.jpg"
+        image: "/images/2.jpg",
+        url: "#"
     },
     {
         title: "SPIN Designer Hostel El Nido: Our Best Hostel Experience",
         source: "thepoortraveler.net",
-        image: "/images/3.jpg"
+        image: "/images/3.jpg",
+        url: "#"
     },
     {
         title: "Member’s Benefit: The Strand Boutique Resort",
         source: "digitalnomads.world",
-        image: "/images/4.jpg"
+        image: "/images/4.jpg",
+        url: "#"
     }
 ];
 
@@ -119,6 +123,7 @@ export const PRESS_FEATURES: PressFeature[] = [
 // ============================================
 
 export const NAV_LINKS = [
+    { name: 'Home', href: '#home' },
     { name: 'About Us', href: '#about-us' },
     { name: 'Eat & Drink', href: '#eat-and-drink' },
     { name: 'Features', href: '#features' },
@@ -126,3 +131,20 @@ export const NAV_LINKS = [
     { name: 'Careers', href: '#careers' },
     { name: 'Contact', href: '#contact' },
 ];
+
+export const CONTACT_INFO = {
+    email: "info@sandybeachhospitality.com",
+    phone: ["+63-2-8772-6272 loc. 103", "+63-2-7000-4768"]
+};
+
+export const ADDRESS = {
+    line1: "Sandy Beach Hospitality",
+    line2: "Puerto Princesa, Palawan, Philippines" // Placeholder, need to verify
+};
+
+export const SOCIAL_LINKS = {
+    facebook: "https://www.facebook.com/profile.php?id=61561543921265",
+    instagram: "https://www.instagram.com/sbhph/",
+    tiktok: "#" // Placeholder based on wireframe
+};
+

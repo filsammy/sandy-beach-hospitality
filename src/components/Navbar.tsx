@@ -46,17 +46,17 @@ const Navbar: React.FC = () => {
 
         {/* Desktop Menu */}
         <div className="hidden md:flex items-center gap-8">
-          {['Home', 'Destinations', 'Experiences', 'About', 'Contact'].map((item) => (
+          {NAV_LINKS.map((item) => (
             <Link
-              key={item}
-              href={`#${item.toLowerCase().replace(' ', '-')}`}
+              key={item.name}
+              href={item.href}
               className={`text-sm font-medium tracking-wider uppercase hover:text-ocean-400 transition-colors duration-300 ${isScrolled ? 'text-slate-800' : 'text-white'}`}
             >
-              {item}
+              {item.name}
             </Link>
           ))}
           <button className={`border-2 px-8 py-3 text-sm font-bold rounded-full transition-all duration-300 transform hover:scale-105 ${isScrolled
-            ? 'border-white text-white hover:bg-white hover:text-ocean-500'
+            ? 'border-ocean-500 text-ocean-500 hover:bg-ocean-500 hover:text-white'
             : 'border-white text-white hover:bg-white hover:text-ocean-900'
             }`}>
             Book Now!

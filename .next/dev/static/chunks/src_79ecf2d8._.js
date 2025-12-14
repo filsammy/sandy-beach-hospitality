@@ -9,6 +9,10 @@
 // TYPE DEFINITIONS
 // ============================================
 __turbopack_context__.s([
+    "ADDRESS",
+    ()=>ADDRESS,
+    "CONTACT_INFO",
+    ()=>CONTACT_INFO,
     "DINING",
     ()=>DINING,
     "HERO_SLIDES",
@@ -24,7 +28,9 @@ __turbopack_context__.s([
     "PRESS_FEATURES",
     ()=>PRESS_FEATURES,
     "PROPERTIES",
-    ()=>PROPERTIES
+    ()=>PROPERTIES,
+    "SOCIAL_LINKS",
+    ()=>SOCIAL_LINKS
 ]);
 const HERO_SLIDES = [
     '/images/Spin-Models-9010-scaled.jpg',
@@ -107,25 +113,33 @@ const PRESS_FEATURES = [
     {
         title: "The 10 Coolest Co-Working Spaces in the Philippines",
         source: "thedigitalnomad.asia",
-        image: "/images/1.jpg"
+        image: "/images/1.jpg",
+        url: "#"
     },
     {
         title: "Looking for a Secluded Private Island Resort in Boracay?",
         source: "proudlyfilipino.com",
-        image: "/images/2.jpg"
+        image: "/images/2.jpg",
+        url: "#"
     },
     {
         title: "SPIN Designer Hostel El Nido: Our Best Hostel Experience",
         source: "thepoortraveler.net",
-        image: "/images/3.jpg"
+        image: "/images/3.jpg",
+        url: "#"
     },
     {
         title: "Member’s Benefit: The Strand Boutique Resort",
         source: "digitalnomads.world",
-        image: "/images/4.jpg"
+        image: "/images/4.jpg",
+        url: "#"
     }
 ];
 const NAV_LINKS = [
+    {
+        name: 'Home',
+        href: '#home'
+    },
     {
         name: 'About Us',
         href: '#about-us'
@@ -151,6 +165,22 @@ const NAV_LINKS = [
         href: '#contact'
     }
 ];
+const CONTACT_INFO = {
+    email: "info@sandybeachhospitality.com",
+    phone: [
+        "+63-2-8772-6272 loc. 103",
+        "+63-2-7000-4768"
+    ]
+};
+const ADDRESS = {
+    line1: "Sandy Beach Hospitality",
+    line2: "Puerto Princesa, Palawan, Philippines" // Placeholder, need to verify
+};
+const SOCIAL_LINKS = {
+    facebook: "https://www.facebook.com/profile.php?id=61561543921265",
+    instagram: "https://www.instagram.com/sbhph/",
+    tiktok: "#" // Placeholder based on wireframe
+};
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
     __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
 }
@@ -239,23 +269,17 @@ const Navbar = ()=>{
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "hidden md:flex items-center gap-8",
                         children: [
-                            [
-                                'Home',
-                                'Destinations',
-                                'Experiences',
-                                'About',
-                                'Contact'
-                            ].map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                    href: `#${item.toLowerCase().replace(' ', '-')}`,
+                            __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$constants$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["NAV_LINKS"].map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                    href: item.href,
                                     className: `text-sm font-medium tracking-wider uppercase hover:text-ocean-400 transition-colors duration-300 ${isScrolled ? 'text-slate-800' : 'text-white'}`,
-                                    children: item
-                                }, item, false, {
+                                    children: item.name
+                                }, item.name, false, {
                                     fileName: "[project]/src/components/Navbar.tsx",
                                     lineNumber: 50,
                                     columnNumber: 13
                                 }, ("TURBOPACK compile-time value", void 0))),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                className: `border-2 px-8 py-3 text-sm font-bold rounded-full transition-all duration-300 transform hover:scale-105 ${isScrolled ? 'border-white text-white hover:bg-white hover:text-ocean-500' : 'border-white text-white hover:bg-white hover:text-ocean-900'}`,
+                                className: `border-2 px-8 py-3 text-sm font-bold rounded-full transition-all duration-300 transform hover:scale-105 ${isScrolled ? 'border-ocean-500 text-ocean-500 hover:bg-ocean-500 hover:text-white' : 'border-white text-white hover:bg-white hover:text-ocean-900'}`,
                                 children: "Book Now!"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/Navbar.tsx",

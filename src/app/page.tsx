@@ -3,8 +3,9 @@ import Hero from '@/components/Hero';
 import { AboutSection } from '@/components/blocks/AboutSection';
 import { BrandsSection } from '@/components/blocks/BrandsSection';
 import { DiningSection } from '@/components/blocks/DiningSection';
-import { CollageSection } from '@/components/blocks/CollageSection';
-import { SocialSection } from '@/components/blocks/SocialSection';
+import { FeaturesSection } from '@/components/blocks/FeaturesSection';
+import { EventsSection } from '@/components/blocks/EventsSection';
+import { CareersSection } from '@/components/blocks/CareersSection';
 import { ContactSection } from '@/components/blocks/ContactSection';
 
 export default function Home() {
@@ -20,9 +21,11 @@ export default function Home() {
                 {/* Experiences Section */}
                 <DiningSection />
 
-                <CollageSection />
+                <FeaturesSection />
 
-                <SocialSection />
+                <EventsSection />
+
+                <CareersSection />
 
                 <ContactSection />
             </main>

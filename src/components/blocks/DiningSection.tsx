@@ -13,7 +13,7 @@ export const DiningSection: React.FC = () => {
 
                 {/* Header with Paper Tear 3 */}
                 <div className="flex flex-col items-center mb-16 md:mb-24">
-                    <span className="text-ocean-600 font-bold tracking-widest uppercase text-sm mb-4 block">Experiences</span>
+                    <span className="text-ocean-600 font-bold tracking-widest uppercase text-sm mb-4 block">Eat & Drink</span>
                     <div className="relative w-full max-w-xl h-24 md:h-32 mb-4">
                         <Image
                             src={PAPER_TEAR_3}
