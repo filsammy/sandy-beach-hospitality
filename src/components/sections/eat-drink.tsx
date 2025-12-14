@@ -42,7 +42,7 @@ export function EatDrink() {
             <div className="container relative z-10 px-4 sm:px-6 lg:px-8">
                 <FadeIn>
                     <div className="mb-8 sm:mb-12 text-center">
-                        <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight text-gray-900">
+                        <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight text-gray-900 font-roca">
                             Eat and Drink
                         </h2>
                     </div>
@@ -56,8 +56,8 @@ export function EatDrink() {
                                     "group relative flex flex-col items-center text-center",
                                 )}
                             >
-                                <Link href={item.link} target="_blank" className="relative block w-full max-w-sm mx-auto overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
-                                    <div className="relative aspect-[4/5] w-full">
+                                <Link href={item.link} target="_blank" className="relative block w-full max-w-sm mx-auto overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 hover-lift">
+                                    <div className="relative aspect-[4/5] w-full image-overlay">
                                         <Image
                                             src={item.image}
                                             alt={item.name}
@@ -69,16 +69,9 @@ export function EatDrink() {
                                 </Link>
 
                                 <div className="mt-4 sm:mt-6 flex flex-col items-center">
-                                    <div className="relative mb-2 sm:mb-3 h-4 sm:h-6 w-40 sm:w-48 opacity-70">
-                                        <Image
-                                            src="/images/PAPER-TEAR-2.png"
-                                            alt="Decorative tear"
-                                            fill
-                                            className="object-contain"
-                                        />
-                                    </div>
-                                    <h3 className="text-lg sm:text-xl font-bold text-gray-900">
-                                        <Link href={item.link} target="_blank" className="hover:text-primary transition-colors">
+                                    <div className="relative mb-2 sm:mb-3 h-4 sm:h-6 w-40 sm:w-48 opacity-70 paper-tear" />
+                                    <h3 className="text-lg sm:text-xl font-bold text-gray-900 font-roca">
+                                        <Link href={item.link} target="_blank" className="hover:text-brand-orange transition-colors">
                                             {item.name}
                                         </Link>
                                     </h3>

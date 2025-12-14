@@ -34,7 +34,7 @@ export function Events() {
             <div className="container relative z-10 px-4 sm:px-6 lg:px-8">
                 <FadeIn>
                     <div className="mb-8 sm:mb-12 text-center">
-                        <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight text-gray-900">
+                        <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight text-gray-900 font-roca">
                             Events
                         </h2>
                     </div>
@@ -44,19 +44,21 @@ export function Events() {
                     {EVENTS.map((event, i) => (
                         <FadeIn key={i} delay={i * 0.2} className={cn("h-full", event.colSpan)}>
                             <div
-                                className="relative aspect-video w-full h-full overflow-hidden rounded-lg shadow-md hover:shadow-lg transition-shadow bg-gray-200 cursor-pointer group"
+                                className="relative aspect-video w-full h-full overflow-hidden rounded-lg shadow-md hover:shadow-lg transition-shadow bg-gray-200 cursor-pointer group hover-lift"
                                 onClick={() => {
                                     setIndex(i);
                                     setOpen(true);
                                 }}
                             >
-                                <Image
-                                    src={event.image}
-                                    alt={event.alt}
-                                    fill
-                                    className="object-cover transition-transform duration-500 group-hover:scale-105"
-                                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                                />
+                                <div className="relative w-full h-full image-overlay">
+                                    <Image
+                                        src={event.image}
+                                        alt={event.alt}
+                                        fill
+                                        className="object-cover transition-transform duration-500 group-hover:scale-105"
+                                        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                                    />
+                                </div>
                                 <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300" />
                             </div>
                         </FadeIn>

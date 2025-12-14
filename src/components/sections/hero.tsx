@@ -58,9 +58,9 @@ export function Hero() {
                     transition={{ duration: 0.8, delay: 0.2 }}
                     className="w-full max-w-7xl mx-auto text-center"
                 >
-                    <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tight leading-tight sm:leading-tight md:leading-tight">
+                    <h1 className="hero-title text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tight leading-tight sm:leading-tight md:leading-tight font-roca">
                         Experience and Comfort
-                        <span className="block text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl mt-2 sm:mt-3 md:mt-4 text-primary-foreground/90">Redefined: Crafted Just for You</span>
+                        <span className="hero-subtitle block text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl mt-2 sm:mt-3 md:mt-4 text-primary-foreground/90">Redefined: Crafted Just for You</span>
                     </h1>
                 </motion.div>
 
@@ -70,7 +70,7 @@ export function Hero() {
                     transition={{ duration: 0.8, delay: 0.4 }}
                     className="w-full max-w-2xl mx-auto text-center mt-4 sm:mt-6"
                 >
-                    <p className="text-base sm:text-lg md:text-xl text-gray-200 px-2 sm:px-0">
+                    <p className="text-base sm:text-lg md:text-xl text-gray-200 px-2 sm:px-0 font-roboto">
                         Your home away from home in the heart of the Philippines.
                     </p>
                 </motion.div>

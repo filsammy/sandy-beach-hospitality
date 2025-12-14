@@ -38,7 +38,7 @@ export function Features() {
             <div className="container relative z-10 px-4 sm:px-6 lg:px-8">
                 <FadeIn>
                     <div className="mb-8 sm:mb-12 text-center">
-                        <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight text-gray-900">
+                        <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight text-gray-900 font-roca">
                             Features
                         </h2>
                     </div>
@@ -47,24 +47,26 @@ export function Features() {
                 <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 sm:gap-8 md:grid-cols-2 lg:grid-cols-4">
                     {FEATURES.map((feature, index) => (
                         <FadeIn key={index} delay={index * 0.1} className="group flex flex-col overflow-hidden h-full">
-                            <Link href={feature.link} target="_blank" className="relative block aspect-square w-full overflow-hidden rounded-lg bg-gray-200">
-                                <Image
-                                    src={feature.image}
-                                    alt={feature.title}
-                                    fill
-                                    className="object-cover transition-transform duration-500 group-hover:scale-110"
-                                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                                />
+                            <Link href={feature.link} target="_blank" className="relative block aspect-square w-full overflow-hidden rounded-lg bg-gray-200 hover-lift">
+                                <div className="relative w-full h-full image-overlay">
+                                    <Image
+                                        src={feature.image}
+                                        alt={feature.title}
+                                        fill
+                                        className="object-cover transition-transform duration-500 group-hover:scale-110"
+                                        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                                    />
+                                </div>
                             </Link>
                             <div className="mt-3 sm:mt-4 flex flex-1 flex-col justify-between">
                                 <div>
-                                    <h3 className="text-base sm:text-lg font-bold text-gray-900 line-clamp-3 group-hover:text-primary transition-colors">
+                                    <h3 className="text-base sm:text-lg font-bold text-gray-900 line-clamp-3 group-hover:text-brand-orange transition-colors font-roca">
                                         <Link href={feature.link} target="_blank">
                                             {feature.title}
                                         </Link>
                                     </h3>
                                 </div>
-                                <p className="mt-2 text-xs sm:text-sm text-gray-500">by: {feature.source}</p>
+                                <p className="mt-2 text-xs sm:text-sm text-gray-500 font-roboto">by: {feature.source}</p>
                             </div>
                         </FadeIn>
                     ))}

@@ -38,7 +38,7 @@ export function TravellersChoice() {
             <div className="container relative z-10 px-4 sm:px-6 lg:px-8">
                 <FadeIn>
                     <div className="mb-8 sm:mb-12 text-center">
-                        <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight text-gray-900">
+                        <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight text-gray-900 font-roca">
                             Traveller&apos;s Choice
                         </h2>
                     </div>
@@ -47,7 +47,7 @@ export function TravellersChoice() {
                 <div className="mx-auto grid max-w-7xl grid-cols-2 gap-3 sm:gap-4 md:gap-6">
                     {AWARDS.map((award, index) => (
                         <FadeIn key={`${award.name}-${index}`} delay={index * 0.1} className="flex flex-col items-center">
-                            <Link href={award.link} target="_blank" className="relative block w-full aspect-[255/300] max-w-[140px] sm:max-w-[180px] md:max-w-[200px] overflow-hidden rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+                            <Link href={award.link} target="_blank" className="relative block w-full aspect-[255/300] max-w-[140px] sm:max-w-[180px] md:max-w-[200px] overflow-hidden rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 hover-lift">
                                 <Image
                                     src={award.image}
                                     alt={`${award.name} Traveller's Choice Award ${award.year}`}
@@ -56,8 +56,8 @@ export function TravellersChoice() {
                                     sizes="(max-width: 768px) 40vw, (max-width: 1024px) 20vw, 15vw"
                                 />
                             </Link>
-                            <h3 className="mt-2 sm:mt-4 text-center text-xs sm:text-sm font-semibold text-gray-700">
-                                <Link href={award.link} target="_blank" className="hover:text-primary transition-colors">
+                            <h3 className="mt-2 sm:mt-4 text-center text-xs sm:text-sm font-semibold text-gray-700 font-roboto">
+                                <Link href={award.link} target="_blank" className="hover:text-brand-orange transition-colors">
                                     {award.name}
                                 </Link>
                             </h3>

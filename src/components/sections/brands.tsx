@@ -44,8 +44,8 @@ export function Brands() {
                                 index === 1 ? "lg:mt-12" : ""
                             )}
                         >
-                            <Link href={brand.link} target="_blank" className="relative block w-full max-w-md mx-auto overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
-                                <div className="relative aspect-[4/5] w-full">
+                            <Link href={brand.link} target="_blank" className="relative block w-full max-w-md mx-auto overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 hover-lift">
+                                <div className="relative aspect-[4/5] w-full image-overlay">
                                     <Image
                                         src={brand.image}
                                         alt={brand.name}
@@ -58,21 +58,14 @@ export function Brands() {
 
                             <div className="mt-6 sm:mt-8 flex flex-col items-center">
                                 {/* Decorative Tear */}
-                                <div className="relative mb-3 sm:mb-4 h-6 w-48 sm:w-64 opacity-80">
-                                    <Image
-                                        src="/images/PAPER-TEAR-2.png"
-                                        alt="Decorative tear"
-                                        fill
-                                        className="object-contain"
-                                    />
-                                </div>
+                                <div className="relative mb-3 sm:mb-4 h-6 w-48 sm:w-64 opacity-80 paper-tear" />
 
-                                <h3 className="text-lg sm:text-xl lg:text-2xl font-bold text-gray-900">
-                                    <Link href={brand.link} target="_blank" className="hover:text-primary transition-colors">
+                                <h3 className="text-lg sm:text-xl lg:text-2xl font-bold text-gray-900 font-roca">
+                                    <Link href={brand.link} target="_blank" className="hover:text-brand-orange transition-colors">
                                         {brand.name}
                                     </Link>
                                 </h3>
-                                <p className="mt-1 text-xs sm:text-sm font-medium text-gray-500 uppercase tracking-widest">
+                                <p className="mt-1 text-xs sm:text-sm font-medium text-gray-500 uppercase tracking-widest font-roboto">
                                     {brand.location}
                                 </p>
                             </div>

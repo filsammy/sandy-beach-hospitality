@@ -56,7 +56,7 @@ export function Header() {
                             key={link.name}
                             href={link.href}
                             className={cn(
-                                "text-xs xl:text-sm font-serif font-bold tracking-widest transition-colors uppercase whitespace-nowrap",
+                                "nav-link text-xs xl:text-sm font-serif font-bold tracking-widest transition-colors uppercase whitespace-nowrap",
                                 isScrolled ? "text-[#1a1a1a] hover:text-white" : "text-white hover:text-brand-orange"
                             )}
                         >
@@ -85,7 +85,7 @@ export function Header() {
                             key={link.name}
                             href={link.href}
                             className={cn(
-                                "text-xs xl:text-sm font-serif font-bold tracking-widest transition-colors uppercase whitespace-nowrap",
+                                "nav-link text-xs xl:text-sm font-serif font-bold tracking-widest transition-colors uppercase whitespace-nowrap",
                                 isScrolled ? "text-[#1a1a1a] hover:text-white" : "text-white hover:text-brand-orange"
                             )}
                         >
@@ -113,7 +113,7 @@ export function Header() {
             {/* Mobile Menu Overlay */}
             <div
                 className={cn(
-                    "fixed inset-0 z-0 bg-brand-orange pt-20 sm:pt-24 px-4 sm:px-6 transition-transform duration-300 ease-in-out lg:hidden",
+                    "mobile-menu-overlay fixed inset-0 z-0 bg-brand-orange pt-20 sm:pt-24 px-4 sm:px-6 transition-transform duration-300 ease-in-out lg:hidden",
                     isMobileMenuOpen ? "translate-x-0" : "translate-x-full"
                 )}
             >
