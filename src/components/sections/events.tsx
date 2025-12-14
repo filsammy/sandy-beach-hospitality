@@ -5,6 +5,7 @@ import Image from "next/image";
 import { cn } from "@/lib/utils";
 import Lightbox from "yet-another-react-lightbox";
 import "yet-another-react-lightbox/styles.css";
+import { FadeIn } from "@/components/ui/fade-in";
 
 const EVENTS = [
     {
@@ -31,33 +32,33 @@ export function Events() {
     return (
         <section className="relative w-full overflow-hidden bg-gray-50 py-16 sm:py-24" id="events">
             <div className="container relative z-10 px-4 sm:px-6 lg:px-8">
-                <div className="mb-12 text-center">
-                    <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl md:text-5xl">
-                        Events
-                    </h2>
-                </div>
+                <FadeIn>
+                    <div className="mb-12 text-center">
+                        <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl md:text-5xl">
+                            Events
+                        </h2>
+                    </div>
+                </FadeIn>
 
                 <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
                     {EVENTS.map((event, i) => (
-                        <div
-                            key={i}
-                            className={cn(
-                                "relative aspect-video w-full overflow-hidden rounded-lg shadow-md hover:shadow-lg transition-shadow bg-gray-200 cursor-pointer group",
-                                event.colSpan
-                            )}
-                            onClick={() => {
-                                setIndex(i);
-                                setOpen(true);
-                            }}
-                        >
-                            <Image
-                                src={event.image}
-                                alt={event.alt}
-                                fill
-                                className="object-cover transition-transform duration-500 group-hover:scale-105"
-                            />
-                            <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300" />
-                        </div>
+                        <FadeIn key={i} delay={i * 0.2} className={cn("h-full", event.colSpan)}>
+                            <div
+                                className="relative aspect-video w-full h-full overflow-hidden rounded-lg shadow-md hover:shadow-lg transition-shadow bg-gray-200 cursor-pointer group"
+                                onClick={() => {
+                                    setIndex(i);
+                                    setOpen(true);
+                                }}
+                            >
+                                <Image
+                                    src={event.image}
+                                    alt={event.alt}
+                                    fill
+                                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                                />
+                                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300" />
+                            </div>
+                        </FadeIn>
                     ))}
                 </div>
             </div>

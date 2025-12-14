@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
+import { FadeIn } from "@/components/ui/fade-in";
 
 const BRANDS = [
     {
@@ -34,10 +35,11 @@ export function Brands() {
             <div className="container relative z-10 px-4 sm:px-6 lg:px-8">
                 <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
                     {BRANDS.map((brand, index) => (
-                        <div
-                            key={brand.name}
+                        <FadeIn 
+                            key={brand.name} 
+                            delay={index * 0.2} 
                             className={cn(
-                                "group relative flex flex-col items-center text-center",
+                                "group relative flex flex-col items-center text-center h-full",
                                 // Staggered layout effect for desktop
                                 index === 1 ? "lg:mt-12" : ""
                             )}
@@ -73,7 +75,7 @@ export function Brands() {
                                     {brand.location}
                                 </p>
                             </div>
-                        </div>
+                        </FadeIn>
                     ))}
                 </div>
             </div>

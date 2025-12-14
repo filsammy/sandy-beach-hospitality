@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
+import { FadeIn } from "@/components/ui/fade-in";
 
 const EAT_DRINK = [
     {
@@ -39,47 +40,50 @@ export function EatDrink() {
             </div>
 
             <div className="container relative z-10 px-4 sm:px-6 lg:px-8">
-                <div className="mb-12 text-center">
-                    <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl md:text-5xl">
-                        Eat and Drink
-                    </h2>
-                </div>
+                <FadeIn>
+                    <div className="mb-12 text-center">
+                        <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl md:text-5xl">
+                            Eat and Drink
+                        </h2>
+                    </div>
+                </FadeIn>
 
                 <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-3">
                     {EAT_DRINK.map((item, index) => (
-                        <div
-                            key={item.name}
-                            className={cn(
-                                "group relative flex flex-col items-center text-center",
-                            )}
-                        >
-                            <Link href={item.link} target="_blank" className="relative block w-full overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
-                                <div className="relative aspect-[4/5] w-full">
-                                    <Image
-                                        src={item.image}
-                                        alt={item.name}
-                                        fill
-                                        className="object-cover transition-transform duration-500 group-hover:scale-110"
-                                    />
-                                </div>
-                            </Link>
+                        <FadeIn key={item.name} delay={index * 0.2}>
+                            <div
+                                className={cn(
+                                    "group relative flex flex-col items-center text-center",
+                                )}
+                            >
+                                <Link href={item.link} target="_blank" className="relative block w-full overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                                    <div className="relative aspect-[4/5] w-full">
+                                        <Image
+                                            src={item.image}
+                                            alt={item.name}
+                                            fill
+                                            className="object-cover transition-transform duration-500 group-hover:scale-110"
+                                        />
+                                    </div>
+                                </Link>
 
-                            <div className="mt-6 flex flex-col items-center">
-                                <div className="relative mb-3 h-6 w-48 opacity-70">
-                                    <Image
-                                        src="/images/PAPER-TEAR-2.png"
-                                        alt="Decorative tear"
-                                        fill
-                                        className="object-contain"
-                                    />
+                                <div className="mt-6 flex flex-col items-center">
+                                    <div className="relative mb-3 h-6 w-48 opacity-70">
+                                        <Image
+                                            src="/images/PAPER-TEAR-2.png"
+                                            alt="Decorative tear"
+                                            fill
+                                            className="object-contain"
+                                        />
+                                    </div>
+                                    <h3 className="text-xl font-bold text-gray-900">
+                                        <Link href={item.link} target="_blank" className="hover:text-primary transition-colors">
+                                            {item.name}
+                                        </Link>
+                                    </h3>
                                 </div>
-                                <h3 className="text-xl font-bold text-gray-900">
-                                    <Link href={item.link} target="_blank" className="hover:text-primary transition-colors">
-                                        {item.name}
-                                    </Link>
-                                </h3>
                             </div>
-                        </div>
+                        </FadeIn>
                     ))}
                 </div>
             </div>

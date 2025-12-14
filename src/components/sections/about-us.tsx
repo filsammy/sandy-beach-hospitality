@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { FadeIn } from "@/components/ui/fade-in";
 
 export function AboutUs() {
     return (
@@ -20,20 +21,24 @@ export function AboutUs() {
                 <div className="mx-auto flex max-w-7xl flex-col gap-12 lg:flex-row lg:items-center lg:gap-16">
                     {/* Header */}
                     <div className="flex-1 text-center lg:text-left">
-                        <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl md:text-5xl">
-                            About Us
-                        </h2>
+                        <FadeIn direction="right">
+                            <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl md:text-5xl">
+                                About Us
+                            </h2>
+                        </FadeIn>
                     </div>
 
                     {/* Content */}
                     <div className="flex-1 text-center lg:text-left">
-                        <p className="text-lg leading-relaxed text-gray-700 sm:text-xl">
-                            We’re your go-to-hospitality crew based right here in the Philippines.
-                            Each of our concepts are unique. We want them to be as awesome as the
-                            beach itself—earthy, delightful, and one-of-a-kind. Picture
-                            interesting spaces, epic experiences, and our signature warm
-                            hospitality welcoming you in.
-                        </p>
+                        <FadeIn direction="left" delay={0.2}>
+                            <p className="text-lg leading-relaxed text-gray-700 sm:text-xl">
+                                We’re your go-to-hospitality crew based right here in the Philippines.
+                                Each of our concepts are unique. We want them to be as awesome as the
+                                beach itself—earthy, delightful, and one-of-a-kind. Picture
+                                interesting spaces, epic experiences, and our signature warm
+                                hospitality welcoming you in.
+                            </p>
+                        </FadeIn>
                     </div>
                 </div>
             </div>

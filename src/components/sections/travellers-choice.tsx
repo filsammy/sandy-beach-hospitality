@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
+import { FadeIn } from "@/components/ui/fade-in";
 
 const AWARDS = [
     {
@@ -35,18 +36,17 @@ export function TravellersChoice() {
     return (
         <section className="relative w-full overflow-hidden bg-gray-50 py-16 sm:py-24">
             <div className="container relative z-10 px-4 sm:px-6 lg:px-8">
-                <div className="mb-12 text-center">
-                    <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl md:text-5xl">
-                        Traveller&apos;s Choice
-                    </h2>
-                </div>
+                <FadeIn>
+                    <div className="mb-12 text-center">
+                        <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl md:text-5xl">
+                            Traveller&apos;s Choice
+                        </h2>
+                    </div>
+                </FadeIn>
 
                 <div className="mx-auto grid max-w-7xl grid-cols-2 gap-8 sm:grid-cols-4">
                     {AWARDS.map((award, index) => (
-                        <div
-                            key={`${award.name}-${index}`}
-                            className="flex flex-col items-center"
-                        >
+                        <FadeIn key={`${award.name}-${index}`} delay={index * 0.1} className="flex flex-col items-center">
                             <Link href={award.link} target="_blank" className="relative block w-full aspect-[255/300] max-w-[200px] overflow-hidden rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
                                 <Image
                                     src={award.image}
@@ -60,7 +60,7 @@ export function TravellersChoice() {
                                     {award.name}
                                 </Link>
                             </h3>
-                        </div>
+                        </FadeIn>
                     ))}
                 </div>
             </div>

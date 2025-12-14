@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
+import { motion } from "framer-motion";
 
 const HERO_IMAGES = [
     "/images/hero/hero-1.jpg",
@@ -50,14 +51,26 @@ export function Hero() {
 
             {/* Content */}
             <div className="relative z-10 flex h-full flex-col items-center justify-center px-4 text-center sm:px-6 lg:px-8">
-                <h1 className="max-w-4xl text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
-                    Experience and Comfort Redefined:
-                    <span className="block text-primary-foreground/90 mt-2">Crafted Just for You</span>
-                </h1>
+                <motion.div
+                    initial={{ opacity: 0, y: 30 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.8, delay: 0.2 }}
+                >
+                    <h1 className="max-w-4xl text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
+                        Experience and Comfort Redefined:
+                        <span className="block text-primary-foreground/90 mt-2">Crafted Just for You</span>
+                    </h1>
+                </motion.div>
 
-                <p className="mt-6 max-w-2xl text-lg text-gray-200 sm:text-xl">
-                    Your home away from home in the heart of the Philippines.
-                </p>
+                <motion.div
+                    initial={{ opacity: 0, y: 30 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.8, delay: 0.4 }}
+                >
+                    <p className="mt-6 max-w-2xl text-lg text-gray-200 sm:text-xl">
+                        Your home away from home in the heart of the Philippines.
+                    </p>
+                </motion.div>
             </div>
         </section>
     );

@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
+import { FadeIn } from "@/components/ui/fade-in";
 
 const FEATURES = [
     {
@@ -35,18 +36,17 @@ export function Features() {
     return (
         <section className="relative w-full overflow-hidden bg-white py-16 sm:py-24" id="features">
             <div className="container relative z-10 px-4 sm:px-6 lg:px-8">
-                <div className="mb-12 text-center">
-                    <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl md:text-5xl">
-                        Features
-                    </h2>
-                </div>
+                <FadeIn>
+                    <div className="mb-12 text-center">
+                        <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl md:text-5xl">
+                            Features
+                        </h2>
+                    </div>
+                </FadeIn>
 
                 <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
                     {FEATURES.map((feature, index) => (
-                        <div
-                            key={index}
-                            className="group flex flex-col overflow-hidden"
-                        >
+                        <FadeIn key={index} delay={index * 0.1} className="group flex flex-col overflow-hidden h-full">
                             <Link href={feature.link} target="_blank" className="relative block aspect-square w-full overflow-hidden rounded-lg bg-gray-200">
                                 <Image
                                     src={feature.image}
@@ -65,7 +65,7 @@ export function Features() {
                                 </div>
                                 <p className="mt-2 text-sm text-gray-500">by: {feature.source}</p>
                             </div>
-                        </div>
+                        </FadeIn>
                     ))}
                 </div>
             </div>
