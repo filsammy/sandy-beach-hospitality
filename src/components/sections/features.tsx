@@ -35,7 +35,7 @@ const FEATURES = [
 export function Features() {
     return (
         <section className="relative w-full overflow-hidden bg-white py-12 sm:py-16 lg:py-24" id="features">
-            <div className="container relative z-10 px-4 sm:px-6 lg:px-8">
+            <div className="container px-4 sm:px-6 lg:px-8">
                 <FadeIn>
                     <div className="mb-8 sm:mb-12 text-center">
                         <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight text-gray-900 font-roca">
@@ -44,7 +44,7 @@ export function Features() {
                     </div>
                 </FadeIn>
 
-                <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 sm:gap-8 md:grid-cols-2 lg:grid-cols-4">
+                <div className="mx-auto max-w-7xl grid grid-cols-1 gap-6 sm:gap-8 md:grid-cols-2 lg:grid-cols-4">
                     {FEATURES.map((feature, index) => (
                         <FadeIn key={index} delay={index * 0.1} className="group flex flex-col h-full">
                             <Link href={feature.link} target="_blank" className="relative block aspect-square w-full overflow-hidden rounded-lg bg-gray-200 hover-lift">
@@ -53,8 +53,9 @@ export function Features() {
                                         src={feature.image}
                                         alt={feature.title}
                                         fill
-                                        className="object-cover transition-transform duration-500 group-hover:scale-110"
+                                        className="object-cover transition-transform duration-500 group-hover:scale-110 select-none pointer-events-none"
                                         sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                                        draggable={false}
                                     />
                                 </div>
                             </Link>
@@ -71,15 +72,6 @@ export function Features() {
                         </FadeIn>
                     ))}
                 </div>
-            </div>
-            {/* Decorative Plane Trace Bottom Right similar to index.htm */}
-            <div className="absolute bottom-0 right-0 z-0 h-48 sm:h-64 w-full max-w-xs sm:max-w-md opacity-10 pointer-events-none">
-                <Image
-                    src="/images/plane-trace.png"
-                    alt="Decorative plane trace"
-                    fill
-                    className="object-contain object-right-bottom"
-                />
             </div>
         </section>
     );
