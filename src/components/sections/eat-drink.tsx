@@ -29,15 +29,6 @@ const EAT_DRINK = [
 export function EatDrink() {
     return (
         <section className="relative w-full overflow-hidden bg-white py-12 sm:py-16 lg:py-24" id="eat-drink">
-            {/* Decorative Tear Top */}
-            <div className="absolute top-0 left-0 z-10 w-full h-8 sm:h-12 lg:h-24 -mt-1">
-                <Image
-                    src="/images/PAPER-TEAR-2.png"
-                    alt="Decorative tear"
-                    fill
-                    className="object-cover object-bottom rotate-180"
-                />
-            </div>
 
             <div className="container relative z-10 px-4 sm:px-6 lg:px-8">
                 <FadeIn>
@@ -83,15 +74,7 @@ export function EatDrink() {
                     ))}
                 </div>
             </div>
-            {/* Decorative Plane Trace */}
-            <div className="absolute top-1/2 left-0 z-0 h-48 w-48 opacity-5 -translate-y-1/2 pointer-events-none hidden lg:block">
-                <Image
-                    src="/images/plane-trace.png"
-                    alt="Decorative plane trace"
-                    fill
-                    className="object-contain"
-                />
-            </div>
+
         </section>
     );
 }

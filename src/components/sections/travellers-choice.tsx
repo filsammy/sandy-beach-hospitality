@@ -68,15 +68,6 @@ export function TravellersChoice() {
                 </div>
             </div>
 
-            {/* Decorative Plane Trace */}
-            <div className="absolute top-1/2 right-0 z-0 h-48 w-48 opacity-10 -translate-y-1/2 pointer-events-none hidden lg:block">
-                <Image
-                    src="/images/plane-trace.png"
-                    alt="Decorative plane trace"
-                    fill
-                    className="object-contain rotate-90"
-                />
-            </div>
         </section>
     );
 }

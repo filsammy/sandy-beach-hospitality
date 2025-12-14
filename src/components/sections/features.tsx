@@ -68,7 +68,7 @@ export function Features() {
                                             </Link>
                                         </h3>
                                     </div>
-                                    <p className="mt-2 text-xs sm:text-sm text-gray-500 font-roboto text-left">by: {feature.source}</p>
+                                    <p className="mt-2 text-xs sm:text-sm text-gray-500 font-roboto text-center">by: {feature.source}</p>
                                 </div>
                             </FadeIn>
                         </div>

@@ -34,7 +34,7 @@ export function SocialFeed() {
             <div className="container px-4 sm:px-6 lg:px-8">
                 <FadeIn>
                     <div className="flex flex-col items-center justify-between gap-6 sm:gap-8 lg:flex-row lg:items-end mb-8 sm:mb-12">
-                        <div className="text-center lg:text-left">
+                        <div className="text-center">
                             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-gray-900 font-roca">
                                 Check us out on Tiktok
                             </h2>

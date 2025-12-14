@@ -76,15 +76,6 @@ export function Events() {
                 slides={EVENTS.map((e) => ({ src: e.image, alt: e.alt }))}
             />
 
-            {/* Decorative Plane Trace */}
-            <div className="absolute top-1/2 left-0 z-0 h-48 w-48 opacity-10 -translate-y-1/2 pointer-events-none hidden lg:block">
-                <Image
-                    src="/images/plane-trace.png"
-                    alt="Decorative plane trace"
-                    fill
-                    className="object-contain"
-                />
-            </div>
         </section>
     );
 }
