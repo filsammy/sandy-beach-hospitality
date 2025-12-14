@@ -28,9 +28,9 @@ const EAT_DRINK = [
 
 export function EatDrink() {
     return (
-        <section className="relative w-full overflow-hidden bg-white py-16 sm:py-24" id="eat-drink">
+        <section className="relative w-full overflow-hidden bg-white py-12 sm:py-16 lg:py-24" id="eat-drink">
             {/* Decorative Tear Top */}
-            <div className="absolute top-0 left-0 z-10 w-full h-12 sm:h-24 -mt-1">
+            <div className="absolute top-0 left-0 z-10 w-full h-8 sm:h-12 lg:h-24 -mt-1">
                 <Image
                     src="/images/PAPER-TEAR-2.png"
                     alt="Decorative tear"
@@ -41,14 +41,14 @@ export function EatDrink() {
 
             <div className="container relative z-10 px-4 sm:px-6 lg:px-8">
                 <FadeIn>
-                    <div className="mb-12 text-center">
-                        <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl md:text-5xl">
+                    <div className="mb-8 sm:mb-12 text-center">
+                        <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight text-gray-900">
                             Eat and Drink
                         </h2>
                     </div>
                 </FadeIn>
 
-                <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-3">
+                <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 sm:gap-10 lg:grid-cols-3">
                     {EAT_DRINK.map((item, index) => (
                         <FadeIn key={item.name} delay={index * 0.2}>
                             <div
@@ -56,19 +56,20 @@ export function EatDrink() {
                                     "group relative flex flex-col items-center text-center",
                                 )}
                             >
-                                <Link href={item.link} target="_blank" className="relative block w-full overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
+                                <Link href={item.link} target="_blank" className="relative block w-full max-w-sm mx-auto overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
                                     <div className="relative aspect-[4/5] w-full">
                                         <Image
                                             src={item.image}
                                             alt={item.name}
                                             fill
                                             className="object-cover transition-transform duration-500 group-hover:scale-110"
+                                            sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                                         />
                                     </div>
                                 </Link>
 
-                                <div className="mt-6 flex flex-col items-center">
-                                    <div className="relative mb-3 h-6 w-48 opacity-70">
+                                <div className="mt-4 sm:mt-6 flex flex-col items-center">
+                                    <div className="relative mb-2 sm:mb-3 h-4 sm:h-6 w-40 sm:w-48 opacity-70">
                                         <Image
                                             src="/images/PAPER-TEAR-2.png"
                                             alt="Decorative tear"
@@ -76,7 +77,7 @@ export function EatDrink() {
                                             className="object-contain"
                                         />
                                     </div>
-                                    <h3 className="text-xl font-bold text-gray-900">
+                                    <h3 className="text-lg sm:text-xl font-bold text-gray-900">
                                         <Link href={item.link} target="_blank" className="hover:text-primary transition-colors">
                                             {item.name}
                                         </Link>
@@ -88,7 +89,7 @@ export function EatDrink() {
                 </div>
             </div>
             {/* Decorative Plane Trace */}
-            <div className="absolute top-1/2 left-0 z-0 h-64 w-64 opacity-5 -translate-y-1/2 pointer-events-none">
+            <div className="absolute top-1/2 left-0 z-0 h-48 w-48 opacity-5 -translate-y-1/2 pointer-events-none hidden lg:block">
                 <Image
                     src="/images/plane-trace.png"
                     alt="Decorative plane trace"

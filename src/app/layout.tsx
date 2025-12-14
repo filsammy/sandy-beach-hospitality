@@ -30,7 +30,9 @@ const robotoSlab = Roboto_Slab({
 
 export const metadata: Metadata = {
   title: "Experience state-of-the art facilities and world class personalized service at Sandy Beach Hospitality",
-  description: "We’re your go-to-hospitality crew based right here in the Philippines. Each of our concepts are unique.",
+  description: "We're your go-to-hospitality crew based right here in the Philippines. Each of our concepts are unique.",
+  viewport: "width=device-width, initial-scale=1, maximum-scale=5",
+  robots: "index, follow",
 };
 
 export default function RootLayout({
@@ -40,6 +42,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
+      <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+      </head>
       <body
         className={`${robaTwo.variable} ${roboto.variable} ${robotoSlab.variable} antialiased min-h-screen flex flex-col font-sans`}
       >

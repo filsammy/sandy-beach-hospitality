@@ -11,17 +11,17 @@ const EVENTS = [
     {
         image: "/images/events/EVENTS-02.webp",
         alt: "Event 2",
-        colSpan: "col-span-1 sm:col-span-2 lg:col-span-1",
+        colSpan: "col-span-1",
     },
     {
         image: "/images/events/EVENTS-03.webp",
         alt: "Event 3",
-        colSpan: "col-span-1 sm:col-span-2 lg:col-span-1",
+        colSpan: "col-span-1",
     },
     {
         image: "/images/events/EVENTS-02.webp",
         alt: "Event 2 Repeat",
-        colSpan: "col-span-1 sm:col-span-2 lg:col-span-1",
+        colSpan: "col-span-1",
     },
 ];
 
@@ -30,17 +30,17 @@ export function Events() {
     const [index, setIndex] = useState(0);
 
     return (
-        <section className="relative w-full overflow-hidden bg-gray-50 py-16 sm:py-24" id="events">
+        <section className="relative w-full overflow-hidden bg-gray-50 py-12 sm:py-16 lg:py-24" id="events">
             <div className="container relative z-10 px-4 sm:px-6 lg:px-8">
                 <FadeIn>
-                    <div className="mb-12 text-center">
-                        <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl md:text-5xl">
+                    <div className="mb-8 sm:mb-12 text-center">
+                        <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight text-gray-900">
                             Events
                         </h2>
                     </div>
                 </FadeIn>
 
-                <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                <div className="mx-auto grid max-w-7xl grid-cols-1 gap-4 sm:gap-6 md:grid-cols-2 lg:grid-cols-3">
                     {EVENTS.map((event, i) => (
                         <FadeIn key={i} delay={i * 0.2} className={cn("h-full", event.colSpan)}>
                             <div
@@ -55,6 +55,7 @@ export function Events() {
                                     alt={event.alt}
                                     fill
                                     className="object-cover transition-transform duration-500 group-hover:scale-105"
+                                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                                 />
                                 <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300" />
                             </div>
@@ -71,7 +72,7 @@ export function Events() {
             />
 
             {/* Decorative Plane Trace */}
-            <div className="absolute top-1/2 left-0 z-0 h-48 w-48 opacity-10 -translate-y-1/2 pointer-events-none hidden md:block">
+            <div className="absolute top-1/2 left-0 z-0 h-48 w-48 opacity-10 -translate-y-1/2 pointer-events-none hidden lg:block">
                 <Image
                     src="/images/plane-trace.png"
                     alt="Decorative plane trace"

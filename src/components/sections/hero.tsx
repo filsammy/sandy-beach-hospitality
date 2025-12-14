@@ -40,25 +40,27 @@ export function Hero() {
                             src={src}
                             alt={`Hero Background ${index + 1}`}
                             fill
-                            className="object-cover opacity-60"
+                            className="object-cover opacity-60 sm:opacity-70"
                             priority={index === 0}
+                            sizes="100vw"
                         />
                     </div>
                 ))}
                 {/* Overlay Gradient */}
-                <div className="absolute inset-0 bg-black/40" />
+                <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/40 to-black/60" />
             </div>
 
             {/* Content */}
-            <div className="relative z-10 flex h-full flex-col items-center justify-center px-4 text-center sm:px-6 lg:px-8">
+            <div className="relative z-10 flex h-full flex-col items-center justify-center px-4 sm:px-6 lg:px-8">
                 <motion.div
                     initial={{ opacity: 0, y: 30 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8, delay: 0.2 }}
+                    className="w-full max-w-7xl mx-auto text-center"
                 >
-                    <h1 className="max-w-4xl text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
-                        Experience and Comfort Redefined:
-                        <span className="block text-primary-foreground/90 mt-2">Crafted Just for You</span>
+                    <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tight leading-tight sm:leading-tight md:leading-tight">
+                        Experience and Comfort
+                        <span className="block text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl mt-2 sm:mt-3 md:mt-4 text-primary-foreground/90">Redefined: Crafted Just for You</span>
                     </h1>
                 </motion.div>
 
@@ -66,8 +68,9 @@ export function Hero() {
                     initial={{ opacity: 0, y: 30 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8, delay: 0.4 }}
+                    className="w-full max-w-2xl mx-auto text-center mt-4 sm:mt-6"
                 >
-                    <p className="mt-6 max-w-2xl text-lg text-gray-200 sm:text-xl">
+                    <p className="text-base sm:text-lg md:text-xl text-gray-200 px-2 sm:px-0">
                         Your home away from home in the heart of the Philippines.
                     </p>
                 </motion.div>

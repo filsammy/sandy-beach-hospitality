@@ -45,18 +45,18 @@ export function Header() {
         <header
             className={cn(
                 "fixed top-0 z-50 w-full transition-all duration-300",
-                isScrolled || isMobileMenuOpen ? "bg-brand-orange shadow-md py-2" : "bg-transparent py-4"
+                isScrolled || isMobileMenuOpen ? "bg-brand-orange shadow-md py-2 sm:py-3" : "bg-transparent py-3 sm:py-4"
             )}
         >
-            <div className="container mx-auto flex items-center justify-center px-4 sm:px-6 lg:px-8 relative">
+            <div className="container mx-auto flex items-center justify-center px-3 sm:px-6 lg:px-8 relative">
                 {/* Desktop Navigation - Left */}
-                <nav className="hidden md:flex items-center gap-12 lg:gap-16 absolute left-1/2 -translate-x-[360px] lg:-translate-x-[450px]">
+                <nav className="hidden lg:flex items-center gap-6 xl:gap-12 absolute left-1/2 -translate-x-[280px] xl:-translate-x-[360px]">
                     {navLinks.slice(0, 3).map((link) => (
                         <Link
                             key={link.name}
                             href={link.href}
                             className={cn(
-                                "text-sm font-serif font-bold tracking-widest transition-colors uppercase",
+                                "text-xs xl:text-sm font-serif font-bold tracking-widest transition-colors uppercase whitespace-nowrap",
                                 isScrolled ? "text-[#1a1a1a] hover:text-white" : "text-white hover:text-brand-orange"
                             )}
                         >
@@ -67,7 +67,7 @@ export function Header() {
 
                 {/* Centered Logo */}
                 <div className="flex-shrink-0 z-10">
-                    <Link href="/" className={cn("block relative transition-all duration-300", isScrolled || isMobileMenuOpen ? "h-16 w-48" : "h-20 w-56")} onClick={() => setIsMobileMenuOpen(false)}>
+                    <Link href="/" className={cn("block relative transition-all duration-300", isScrolled || isMobileMenuOpen ? "h-12 w-36 sm:h-14 sm:w-40" : "h-16 w-44 sm:h-20 sm:w-56")} onClick={() => setIsMobileMenuOpen(false)}>
                         <Image
                             src="/images/sbh-logo-black-scaled.png"
                             alt="Sandy Beach Hospitality"
@@ -79,13 +79,13 @@ export function Header() {
                 </div>
 
                 {/* Desktop Navigation - Right */}
-                <nav className="hidden md:flex items-center gap-12 lg:gap-16 absolute right-1/2 translate-x-[360px] lg:translate-x-[450px]">
+                <nav className="hidden lg:flex items-center gap-6 xl:gap-12 absolute right-1/2 translate-x-[280px] xl:translate-x-[360px]">
                     {navLinks.slice(3).map((link) => (
                         <Link
                             key={link.name}
                             href={link.href}
                             className={cn(
-                                "text-sm font-serif font-bold tracking-widest transition-colors uppercase",
+                                "text-xs xl:text-sm font-serif font-bold tracking-widest transition-colors uppercase whitespace-nowrap",
                                 isScrolled ? "text-[#1a1a1a] hover:text-white" : "text-white hover:text-brand-orange"
                             )}
                         >
@@ -95,16 +95,16 @@ export function Header() {
                 </nav>
 
                 {/* Mobile Menu Button */}
-                <div className="md:hidden absolute right-6 z-20">
+                <div className="lg:hidden absolute right-3 sm:right-6 z-20">
                     <button
                         onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                         className={cn("p-2 transition-colors", isScrolled || isMobileMenuOpen ? "text-[#1a1a1a]" : "text-white")}
                         aria-label="Toggle menu"
                     >
                         {isMobileMenuOpen ? (
-                            <X className="h-8 w-8" />
+                            <X className="h-6 w-6 sm:h-8 sm:w-8" />
                         ) : (
-                            <Menu className="h-8 w-8" />
+                            <Menu className="h-6 w-6 sm:h-8 sm:w-8" />
                         )}
                     </button>
                 </div>
@@ -113,16 +113,16 @@ export function Header() {
             {/* Mobile Menu Overlay */}
             <div
                 className={cn(
-                    "fixed inset-0 z-0 bg-brand-orange pt-24 px-6 transition-transform duration-300 ease-in-out md:hidden",
+                    "fixed inset-0 z-0 bg-brand-orange pt-20 sm:pt-24 px-4 sm:px-6 transition-transform duration-300 ease-in-out lg:hidden",
                     isMobileMenuOpen ? "translate-x-0" : "translate-x-full"
                 )}
             >
-                <nav className="flex flex-col items-center gap-8">
+                <nav className="flex flex-col items-center gap-6 sm:gap-8">
                     {navLinks.map((link) => (
                         <Link
                             key={link.name}
                             href={link.href}
-                            className="text-2xl font-serif font-bold tracking-widest text-[#1a1a1a] hover:text-white transition-colors uppercase"
+                            className="text-xl sm:text-2xl font-serif font-bold tracking-widest text-[#1a1a1a] hover:text-white transition-colors uppercase text-center"
                             onClick={() => setIsMobileMenuOpen(false)}
                         >
                             {link.name}

@@ -34,28 +34,29 @@ const AWARDS = [
 
 export function TravellersChoice() {
     return (
-        <section className="relative w-full overflow-hidden bg-gray-50 py-16 sm:py-24">
+        <section className="relative w-full overflow-hidden bg-gray-50 py-12 sm:py-16 lg:py-24">
             <div className="container relative z-10 px-4 sm:px-6 lg:px-8">
                 <FadeIn>
-                    <div className="mb-12 text-center">
-                        <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl md:text-5xl">
+                    <div className="mb-8 sm:mb-12 text-center">
+                        <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight text-gray-900">
                             Traveller&apos;s Choice
                         </h2>
                     </div>
                 </FadeIn>
 
-                <div className="mx-auto grid max-w-7xl grid-cols-2 gap-8 sm:grid-cols-4">
+                <div className="mx-auto grid max-w-7xl grid-cols-2 gap-3 sm:gap-4 md:gap-6">
                     {AWARDS.map((award, index) => (
                         <FadeIn key={`${award.name}-${index}`} delay={index * 0.1} className="flex flex-col items-center">
-                            <Link href={award.link} target="_blank" className="relative block w-full aspect-[255/300] max-w-[200px] overflow-hidden rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
+                            <Link href={award.link} target="_blank" className="relative block w-full aspect-[255/300] max-w-[140px] sm:max-w-[180px] md:max-w-[200px] overflow-hidden rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300">
                                 <Image
                                     src={award.image}
                                     alt={`${award.name} Traveller's Choice Award ${award.year}`}
                                     fill
                                     className="object-contain"
+                                    sizes="(max-width: 768px) 40vw, (max-width: 1024px) 20vw, 15vw"
                                 />
                             </Link>
-                            <h3 className="mt-4 text-center text-sm font-semibold text-gray-700">
+                            <h3 className="mt-2 sm:mt-4 text-center text-xs sm:text-sm font-semibold text-gray-700">
                                 <Link href={award.link} target="_blank" className="hover:text-primary transition-colors">
                                     {award.name}
                                 </Link>
@@ -66,7 +67,7 @@ export function TravellersChoice() {
             </div>
 
             {/* Decorative Plane Trace */}
-            <div className="absolute top-1/2 right-0 z-0 h-48 w-48 opacity-10 -translate-y-1/2 pointer-events-none">
+            <div className="absolute top-1/2 right-0 z-0 h-48 w-48 opacity-10 -translate-y-1/2 pointer-events-none hidden lg:block">
                 <Image
                     src="/images/plane-trace.png"
                     alt="Decorative plane trace"
