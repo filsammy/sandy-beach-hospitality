@@ -33,16 +33,12 @@ export function Brands() {
     return (
         <section className="relative w-full overflow-hidden bg-gray-50 py-12 sm:py-16 lg:py-24" id="brands">
             <div className="container relative z-10 px-4 sm:px-6 lg:px-8">
-                <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 sm:gap-10 lg:gap-12">
+                <div className="mx-auto grid max-w-7xl grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10 lg:gap-12">
                     {BRANDS.map((brand, index) => (
                         <FadeIn 
                             key={brand.name} 
                             delay={index * 0.2} 
-                            className={cn(
-                                "group relative flex flex-col items-center text-center h-full",
-                                // Staggered layout effect for desktop
-                                index === 1 ? "lg:mt-12" : ""
-                            )}
+                            className="group relative flex flex-col items-center text-center h-full"
                         >
                             <Link href={brand.link} target="_blank" className="relative block w-full max-w-md mx-auto overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300 hover-lift">
                                 <div className="relative aspect-[4/5] w-full image-overlay">
