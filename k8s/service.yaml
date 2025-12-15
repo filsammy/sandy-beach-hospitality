@@ -1,13 +1,13 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: strandboracay
+  name: sandybeach
   namespace: dev
   labels:
-    app: strandboracay
+    app: sandybeach
 spec:
   selector:
-    app: strandboracay
+    app: sandybeach
   ports:
     - name: http
       port: 3000
