@@ -1,25 +1,25 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: strandboracay
+  name: sandybeach
   namespace: dev
   labels:
-    app: strandboracay
+    app: sandybeach
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: strandboracay
+      app: sandybeach
   template:
     metadata:
       labels:
-        app: strandboracay
+        app: sandybeach
     spec:
       securityContext:
         fsGroup: 1001
       containers:
         - name: app
-          image: asia-east1-docker.pkg.dev/norse-objective-477100-c8/as1-dev-strand-repo/strandboracay:latest
+          image: asia-east1-docker.pkg.dev/coffee-coding-v1/as1-dev-container-registry/sandybeach:latest
           imagePullPolicy: Always
           ports:
             - name: http

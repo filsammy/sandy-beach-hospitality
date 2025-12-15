@@ -1,8 +1,8 @@
 apiVersion: networking.gke.io/v1
 kind: ManagedCertificate
 metadata:
-  name: strandboracay-cert
+  name: sandybeach-cert
   namespace: dev
 spec:
   domains:
-    - strandboracay-dev.jayrlabs.codes
+    - sandybeach.coffeecoding.co
