@@ -1,0 +1,56 @@
+name: Build and Deploy
+
+on:
+  push:
+    branches: [ "development" ]
+  pull_request:
+    branches: [ "main", "development" ]
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write # Required for Workload Identity Federation
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Google Auth
+        id: auth
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: 'projects/253268530559/locations/global/workloadIdentityPools/github-pool-6178662e/providers/github-provider-6178662e'
+          service_account: 'github-actions-wif-sa@norse-objective-477100-c8.iam.gserviceaccount.com'
+
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@v2
+
+      - name: Configure Docker
+        run: gcloud auth configure-docker asia-east1-docker.pkg.dev
+
+      - name: Build and Push Docker image
+        uses: docker/build-push-action@v5
+        with:
+          context: .
+          file: ./Dockerfile
+          push: true
+          tags: asia-east1-docker.pkg.dev/norse-objective-477100-c8/as1-dev-strand-repo/strandboracay:latest
+
+      - name: Get GKE Credentials
+        uses: google-github-actions/get-gke-credentials@v2
+        with:
+          cluster_name: as1-dev-strand-cluster
+          location: asia-east1
+
+      - name: Deploy to GKE
+        run: |
+          # Apply the manifests
+          kubectl apply -f ./k8s/
+          
+          # Force a restart to pick up the new 'latest' image
+          kubectl rollout restart deployment/strandboracay -n dev
+          
+          # Wait for rollout to finish
+          kubectl rollout status deployment/strandboracay -n dev

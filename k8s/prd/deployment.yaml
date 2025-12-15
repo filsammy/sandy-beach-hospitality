@@ -1,0 +1,59 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: strandboracay
+  namespace: strandboracay
+  labels:
+    app: strandboracay
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: strandboracay
+  template:
+    metadata:
+      labels:
+        app: strandboracay
+    spec:
+      securityContext:
+        fsGroup: 1001
+      containers:
+        - name: app
+          image: asia-east1-docker.pkg.dev/norse-objective-477100-c8/as1-prd-strand-repo/strandboracay:latest
+          imagePullPolicy: Always
+          ports:
+            - name: http
+              containerPort: 3000
+          env:
+            - name: NODE_ENV
+              value: "production"
+            - name: NEXT_TELEMETRY_DISABLED
+              value: "1"
+          readinessProbe:
+            httpGet:
+              path: /
+              port: 3000
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /
+              port: 3000
+            initialDelaySeconds: 15
+            periodSeconds: 20
+          securityContext:
+            allowPrivilegeEscalation: false
+            runAsNonRoot: true
+            runAsUser: 1001
+            runAsGroup: 1001
+            seccompProfile:
+              type: RuntimeDefault
+            capabilities:
+              drop: ["ALL"]
+          resources:
+            requests:
+              cpu: "200m"
+              memory: "256Mi"
+            limits:
+              cpu: "1000m"
+              memory: "1Gi"
