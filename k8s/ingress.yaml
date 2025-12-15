@@ -1,0 +1,21 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: strandboracay
+  namespace: dev
+  annotations:
+    kubernetes.io/ingress.class: "gce"
+    kubernetes.io/ingress.global-static-ip-name: "as1-dev-strand-cluster-ingress-ip"
+    networking.gke.io/managed-certificates: "strandboracay-cert"
+spec:
+  rules:
+    - host: strandboracay-dev.jayrlabs.codes
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: strandboracay
+                port:
+                  number: 3000
