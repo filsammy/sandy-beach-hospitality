@@ -30,9 +30,72 @@ const robotoSlab = Roboto_Slab({
 });
 
 export const metadata: Metadata = {
-  title: "Experience state-of-the art facilities and world class personalized service at Sandy Beach Hospitality",
-  description: "We're your go-to-hospitality crew based right here in the Philippines. Each of our concepts are unique.",
+  title: "Sandy Beach Hospitality | Luxury Resorts & Personalized Service",
+  icons: {
+    icon: [
+      { url: '/images/logo-icon.png' },
+      new URL('/images/logo-icon.png', 'https://sandybeachhospitality.com'),
+    ],
+    shortcut: ['/images/logo-icon.png'],
+    apple: [
+      { url: '/images/logo-icon.png' },
+      { url: '/images/logo-icon.png', sizes: '180x180', type: 'image/png' },
+    ],
+    other: [
+      {
+        rel: 'apple-touch-icon-precomposed',
+        url: '/images/logo-icon.png',
+      },
+    ],
+  },
+  description:
+    "Experience state-of-the-art facilities and world-class personalized service at Sandy Beach Hospitality. We're your go-to hospitality crew based right here in the Philippines. Each of our concepts are unique.",
+  keywords: [
+    "Sandy Beach Hospitality",
+    "Luxury Resorts Philippines",
+    "Philippines Hospitality",
+    "Beach Resorts Philippines",
+    "Personalized Service",
+    "Luxury Travel Asia",
+    "Island Resorts Philippines",
+    "Boutique Hotels Philippines",
+  ],
+  authors: [{ name: "Sandy Beach Hospitality" }],
+  creator: "Sandy Beach Hospitality",
+  publisher: "Sandy Beach Hospitality",
+  metadataBase: new URL("https://sandybeachhospitality.com"),
+  alternates: {
+    canonical: "https://sandybeachhospitality.com",
+  },
   robots: "index, follow",
+  openGraph: {
+    title: "Sandy Beach Hospitality | Luxury Resorts & Personalized Service",
+    description:
+      "Experience state-of-the-art facilities and world-class personalized service at Sandy Beach Hospitality. We're your go-to hospitality crew based right here in the Philippines. Each of our concepts are unique.",
+    url: "https://sandybeachhospitality.com",
+    siteName: "Sandy Beach Hospitality",
+    images: [
+      {
+        url: "https://sandybeachhospitality.com/images/sandy-beach-hospitality-bg.png",
+        width: 1200,
+        height: 630,
+        alt: "Sandy Beach Hospitality - Luxury Resorts in the Philippines",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    site: "@sbhosp",
+    creator: "@sbhosp",
+    title: "Sandy Beach Hospitality | Luxury Resorts & Personalized Service",
+    description:
+      "Experience state-of-the-art facilities and world-class personalized service at Sandy Beach Hospitality. We're your go-to hospitality crew based right here in the Philippines. Each of our concepts are unique.",
+    images: [
+      "https://sandybeachhospitality.com/images/sandy-beach-hospitality-bg.png",
+    ],
+  },
 };
 
 export const viewport: Viewport = {
@@ -48,7 +111,6 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
-
       <body
         className={`${robaTwo.variable} ${roboto.variable} ${robotoSlab.variable} antialiased min-h-screen flex flex-col font-roboto`}
       >

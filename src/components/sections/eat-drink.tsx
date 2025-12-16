@@ -33,7 +33,7 @@ export function EatDrink() {
       id="eat-drink"
     >
       <div className="relative flex justify-center px-4 sm:px-6 lg:px-8">
-        <div className="w-full max-w-6xl">
+        <div className="w-full max-w-7xl">
           <FadeIn>
             <div className="mb-8 sm:mb-10 text-center">
               <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight text-gray-900 font-roca mb-10">

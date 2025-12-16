@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { cn } from "@/lib/utils";
 import { FadeIn } from "@/components/ui/fade-in";
 
 const FEATURES = [
@@ -41,7 +40,7 @@ export function Features() {
       id="features"
     >
       <div className="relative flex justify-center px-4 sm:px-6 lg:px-8">
-        <div className="w-full max-w-6xl">
+        <div className="w-full max-w-7xl">
           <FadeIn>
             <div className="mb-8 sm:mb-10 text-center">
               <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight text-gray-900 font-roca">
@@ -62,7 +61,7 @@ export function Features() {
                     target="_blank"
                     className="relative block aspect-square w-full overflow-hidden rounded-lg bg-gray-200 hover-lift"
                   >
-                    <div className="relative w-full h-full image-overlay">
+                    <div className="relative h-full image-overlay">
                       <Image
                         src={feature.image}
                         alt={feature.title}
