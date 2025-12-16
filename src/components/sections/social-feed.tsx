@@ -29,7 +29,10 @@ const SOCIAL_POSTS = [
 
 export function SocialFeed() {
   return (
-    <section className="w-full bg-gray-50 py-8 sm:py-12 lg:py-16" id="social">
+    <section
+      className="w-full bg-gray-50 py-8 sm:py-12 lg:py-16 bg-[url('/images/sandy-beach-hospitality-bg.png')]"
+      id="social"
+    >
       <div className="relative flex justify-center px-4 sm:px-6 lg:px-8">
         <div className="w-full max-w-6xl">
           <FadeIn>

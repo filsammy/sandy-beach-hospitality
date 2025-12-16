@@ -20,7 +20,7 @@ const EAT_DRINK = [
   },
   {
     name: "Mahogany Lounge",
-    image: "/images/brands/strand-1.png",
+    image: "/images/eat-drink/strand.png",
     link: "https://www.instagram.com/strandmahogany/",
     description: "Relaxing ambiance with exquisite drinks.",
   },
@@ -29,14 +29,14 @@ const EAT_DRINK = [
 export function EatDrink() {
   return (
     <section
-      className="relative w-full overflow-hidden bg-white py-8 sm:py-12 lg:py-16"
+      className="relative w-full overflow-hidden bg-white py-8 sm:py-12 lg:py-16 bg-[url('/images/sandy-beach-hospitality-bg.png')]"
       id="eat-drink"
     >
       <div className="relative flex justify-center px-4 sm:px-6 lg:px-8">
         <div className="w-full max-w-6xl">
           <FadeIn>
             <div className="mb-8 sm:mb-10 text-center">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight text-gray-900 font-roca">
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight text-gray-900 font-roca mb-10">
                 Eat and Drink
               </h2>
             </div>

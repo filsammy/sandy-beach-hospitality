@@ -37,7 +37,7 @@ const FEATURES = [
 export function Features() {
   return (
     <section
-      className="relative w-full overflow-hidden bg-white py-8 sm:py-12 lg:py-16"
+      className="relative w-full overflow-hidden bg-white py-8 sm:py-12 lg:py-16 bg-[url('/images/sandy-beach-hospitality-bg.png')]"
       id="features"
     >
       <div className="relative flex justify-center px-4 sm:px-6 lg:px-8">
@@ -75,7 +75,7 @@ export function Features() {
                   </Link>
                   <div className="mt-3 sm:mt-4 flex-1 flex flex-col justify-between">
                     <div className="flex-1">
-                      <h3 className="text-base sm:text-lg font-bold text-gray-900 leading-tight group-hover:text-brand-orange transition-colors font-roca">
+                      <h3 className="text-center text-lg font-bold text-gray-900 leading-tight group-hover:text-brand-orange transition-colors font-roca">
                         <Link
                           href={feature.link}
                           target="_blank"

@@ -1,48 +1,76 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { FadeIn } from "@/components/ui/fade-in";
 
 export function Careers() {
   return (
     <section
-      className="relative w-full overflow-hidden bg-white py-8 sm:py-12 lg:py-16"
+      className="relative w-full overflow-hidden py-8 sm:py-12 lg:py-16 bg-[url('/images/sandy-beach-hospitality-bg.png')]"
       id="careers"
     >
       <div className="relative flex justify-center px-4 sm:px-6 lg:px-8">
-        <div className="w-full max-w-4xl">
-          <div className="text-center">
+        <div className="w-full max-w-6xl">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-center">
+            {/* Image Section */}
             <FadeIn>
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight text-gray-900 mb-6 sm:mb-8 font-roca">
-                Careers
-              </h2>
-            </FadeIn>
-
-            <FadeIn delay={0.2}>
-              <div className="space-y-4 sm:space-y-6 text-base sm:text-lg text-gray-700 font-roboto">
-                <p>Are you passionate about the Hospitality Industry?</p>
-                <p>
-                  At Sandy Beach Hospitality, we&apos;re excited to grow our
-                  team with exceptional talent who are eager to make a
-                  difference.
-                </p>
-                <p className="font-semibold">We want to hear from you!</p>
+              <div className="lg:hidden">
+                <Image
+                  src="/images/careers/Mobile-Collage-02_edited.webp"
+                  alt="Careers collage"
+                  width={400}
+                  height={500}
+                  className="w-full h-auto mx-auto max-w-sm"
+                />
+              </div>
+              <div className="hidden lg:block">
+                <Image
+                  src="/images/careers/sandy-beach-hospitaly-collage-2.webp"
+                  alt="Careers collage"
+                  width={600}
+                  height={500}
+                  className="w-full max-w-lg h-auto"
+                />
               </div>
             </FadeIn>
 
-            <FadeIn delay={0.4}>
-              <div className="mt-8 sm:mt-12">
-                <h3 className="text-lg sm:text-xl lg:text-2xl font-bold text-gray-900 break-all font-roca">
-                  Email:{" "}
-                  <Link
-                    href="mailto:duran.angelica@sandybeachhospitality.com"
-                    className="text-brand-orange hover:underline decoration-2 underline-offset-4"
-                  >
-                    duran.angelica@sandybeachhospitality.com
-                  </Link>
-                </h3>
-              </div>
-            </FadeIn>
+            {/* Text Section */}
+            <div className="text-center lg:text-left space-y-5">
+              <FadeIn>
+                <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 font-roca">
+                  Careers
+                </h2>
+              </FadeIn>
+
+              <FadeIn delay={0.2}>
+                <div className="space-y-4 text-lg sm:text-xl font-bold text-brand-orange font-roca">
+                  <p>Are you passionate about the Hospitality Industry?</p>
+                  <p>
+                    At Sandy Beach Hospitality, we&apos;re excited to grow our
+                    team with exceptional talent who are eager to make a
+                    difference.
+                  </p>
+                  <p>We want to hear from you!</p>
+                </div>
+              </FadeIn>
+
+              <FadeIn delay={0.4}>
+                <div className="pt-2">
+                  <div className="inline-block border-2 border-dashed border-gray-900 py-2 px-4 font-roca">
+                    <p className="text-base sm:text-lg font-bold text-gray-900">
+                      Email:{" "}
+                      <Link
+                        href="mailto:duran.angelica@sandybeachhospitality.com"
+                        className=" hover:underline decoration-2 underline-offset-4 break-all"
+                      >
+                        duran.angelica@sandybeachhospitality.com
+                      </Link>
+                    </p>
+                  </div>
+                </div>
+              </FadeIn>
+            </div>
           </div>
         </div>
       </div>

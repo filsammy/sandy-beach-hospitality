@@ -31,7 +31,7 @@ export function Events() {
 
   return (
     <section
-      className="relative w-full overflow-hidden bg-gray-50 py-8 sm:py-12 lg:py-16"
+      className="relative w-full overflow-hidden bg-gray-50 py-8 sm:py-12 lg:py-16 bg-[url('/images/sandy-beach-hospitality-bg.png')]"
       id="events"
     >
       <div className="relative flex justify-center px-4 sm:px-6 lg:px-8">

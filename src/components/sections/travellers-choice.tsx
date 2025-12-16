@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { cn } from "@/lib/utils";
 import { FadeIn } from "@/components/ui/fade-in";
 
 const AWARDS = [
@@ -34,7 +33,7 @@ const AWARDS = [
 
 export function TravellersChoice() {
   return (
-    <section className="relative w-full overflow-hidden bg-gray-50 py-8 sm:py-12 lg:py-16">
+    <section className="relative w-full overflow-hidden bg-gray-50 py-8 sm:py-12 lg:py-16 bg-[url('/images/sandy-beach-hospitality-bg.png')]">
       <div className="relative flex justify-center px-4 sm:px-6 lg:px-8">
         <div className="w-full max-w-5xl">
           <FadeIn>
@@ -58,17 +57,18 @@ export function TravellersChoice() {
                   <Link
                     href={award.link}
                     target="_blank"
-                    className="relative block w-full aspect-[255/300] max-w-[180px] overflow-hidden rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 hover-lift"
+                    className="block w-full max-w-[180px] overflow-hidden rounded-lg shadow-sm hover:shadow-md transition-shadow duration-300 hover-lift"
                   >
                     <Image
                       src={award.image}
                       alt={`${award.name} Traveller's Choice Award ${award.year}`}
-                      fill
-                      className="object-contain"
+                      width={255}
+                      height={300}
+                      className="w-full h-auto"
                       sizes="(max-width: 768px) 40vw, (max-width: 1024px) 20vw, 180px"
                     />
                   </Link>
-                  <h3 className="mt-3 sm:mt-4 text-center text-xs sm:text-sm font-semibold text-gray-700 font-roboto">
+                  <h3 className="mt-3 sm:mt-4 text-center text-lg font-semibold text-gray-700 font-roca">
                     <Link
                       href={award.link}
                       target="_blank"

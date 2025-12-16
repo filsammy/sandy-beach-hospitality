@@ -6,7 +6,7 @@ import { Facebook, Instagram } from "lucide-react";
 export function Footer() {
   return (
     <footer
-      className="border-t bg-gray-50 pt-8 sm:pt-12 pb-6 sm:pb-8"
+      className="border-t bg-orange-100 pt-8 sm:pt-12 pb-6 sm:pb-8"
       id="contact"
     >
       <div className="relative flex justify-center px-4 sm:px-6 lg:px-8">
@@ -26,7 +26,7 @@ export function Footer() {
               <Link
                 href="https://www.facebook.com/profile.php?id=61561543921265"
                 target="_blank"
-                className="rounded-full bg-white p-2 sm:p-3 shadow-sm hover:text-brand-orange hover:shadow-md transition-all hover-lift"
+                className="rounded-full bg- p-2 sm:p-3 shadow-sm hover:text-brand-orange hover:shadow-md transition-all hover-lift"
               >
                 <Facebook className="h-5 w-5 sm:h-6 sm:w-6" />
                 <span className="sr-only">Facebook</span>
