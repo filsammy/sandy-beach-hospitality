@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+<<<<<<< HEAD
   images: {
     remotePatterns: [
       {
@@ -11,6 +12,10 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+=======
+  /* config options here */
+  output: "standalone",
+>>>>>>> a379967 (pipeline)
 };
 
 export default nextConfig;
