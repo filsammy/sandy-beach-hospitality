@@ -2,9 +2,13 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
 <<<<<<< HEAD
+<<<<<<< HEAD
   /* config options here */
   output: "standalone",
 =======
+=======
+  output: 'standalone', // Enables standalone output for Docker deployments
+>>>>>>> 79784bb (fix pipeline)
   images: {
     remotePatterns: [
       {
