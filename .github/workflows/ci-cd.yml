@@ -42,19 +42,22 @@ jobs:
       - name: Run linting
         run: npm run lint
 
-      - name: Build and Push Docker image
-        uses: docker/build-push-action@v5
-        with:
-          context: .
-          file: ./Dockerfile
-          push: true
-          tags: ${{ env.GAR_LOCATION }}-docker.pkg.dev/${{ env.PROJECT_ID }}/${{ env.REPOSITORY }}/${{ env.IMAGE }}:${{ github.sha }}
+      # - name: Build and Push Docker image
+      #   uses: docker/build-push-action@v5
+      #   with:
+      #     context: .
+      #     file: ./Dockerfile
+      #     push: true
+      #     tags: ${{ env.GAR_LOCATION }}-docker.pkg.dev/${{ env.PROJECT_ID }}/${{ env.REPOSITORY }}/${{ env.IMAGE }}:${{ github.sha }}
 
       # - name: Run tests
-      #   run: npm test
+      #   run: npm test: 'projects/${{ secrets.GCP_PROJECT }}'
 
-      # - name: Build application
-      #   run: npm run build
+      # GKE Auth workload identity federation
+            # GCP Auth workload identity federation
+      
+      - name: Build application
+        run: npm run build
 
       # - name: Build Docker image
       #   run: |
@@ -69,6 +72,27 @@ jobs:
       # - name: Push Docker image
       #   run: |
       #     docker push ${{ secrets.DOCKER_USERNAME }}/sandybeach:${{ github.sha }}
+      - name: Google Auth
+        id: auth
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: 'projects/${{ env.PROJECT_ID }}/locations/global/workloadIdentityPools/github-pool/providers/github-provider'
+          service_account: 'github-action-sa@${{ env.PROJECT_ID }}.iam.gserviceaccount.com'
+
+      # GCP Cloud SDK
+      - name: Set up Cloud SDK
+        uses: google-github-actions/setup-gcloud@v2
+      # Docker
+      - name: Configure Docker
+        run: gcloud auth configure-docker asia-east1-docker.pkg.dev
+      # Build and Push Docker image
+      - name: Build and Push Docker image
+        uses: docker/build-push-action@v5
+        with:
+          context: .
+          file: ./Dockerfile
+          push: true
+          tags: asia-east1-docker.pkg.dev/${{ env.PROJECT_ID }}/${{ env.REPOSITORY }}/${{ env.IMAGE }}:latest
 
   deploy:
     runs-on: ubuntu-latest
@@ -112,9 +136,9 @@ jobs:
           # Apply the manifests
           kubectl apply -f ./k8s/
 
-          # Force a restart to pick up the new image
-          kubectl set image deployment/sandybeach sandybeach=${{ env.GAR_LOCATION }}-docker.pkg.dev/${{ env.PROJECT_ID }}/${{ env.REPOSITORY }}/${{ env.IMAGE }}:${{ github.sha }} -n dev
+          # # Force a restart to pick up the new image
+          # kubectl set image deployment/${{ env.IMAGE }} sandybeach=${{ env.GAR_LOCATION }}-docker.pkg.dev/${{ env.PROJECT_ID }}/${{ env.REPOSITORY }}/${{ env.IMAGE }}:${{ github.sha }} -n dev
 
           # Wait for rollout to finish
-          kubectl rollout status deployment/sandybeach -n dev
+          kubectl rollout status deployment/${{ env.IMAGE }} -n dev
 
