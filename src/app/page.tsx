@@ -1,6 +1,5 @@
 import { Hero } from "@/components/sections/hero";
 import { AboutUs } from "@/components/sections/about-us";
-import { Brands } from "@/components/sections/brands";
 import { EatDrink } from "@/components/sections/eat-drink";
 import { TravellersChoice } from "@/components/sections/travellers-choice";
 import { Features } from "@/components/sections/features";
@@ -13,9 +12,8 @@ export default function Home() {
     <main className="flex min-h-screen flex-col items-center justify-between">
       <Hero />
       <AboutUs />
-      <Brands />
-      <EatDrink />
       <TravellersChoice />
+      <EatDrink />
       <Features />
       <Events />
       <Careers />

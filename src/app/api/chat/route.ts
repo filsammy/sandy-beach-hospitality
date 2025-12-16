@@ -38,7 +38,7 @@ export async function GET() {
     try {
         const status = await getAIStatus();
         return NextResponse.json(status);
-    } catch (error) {
+    } catch {
         return NextResponse.json(
             { error: 'Unable to check AI status' },
             { status: 500 }
