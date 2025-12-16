@@ -55,14 +55,6 @@ body {
   font-family: 'Roboto Slab', serif;
 }
 
-/* Paper tear effect */
-.paper-tear {
-  background-image: url('/images/PAPER-TEAR-2.png');
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: contain;
-}
-
 /* Custom animations */
 @keyframes fadeInUp {
   from {
