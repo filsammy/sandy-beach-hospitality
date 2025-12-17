@@ -1,4 +1,7 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> 91ed2cb030dd405ca2c09a8a7816e768b6cfe3a0
 FROM node:20-alpine AS deps
 WORKDIR /app
 ENV NEXT_TELEMETRY_DISABLED=1
@@ -23,6 +26,7 @@ COPY --from=builder /app/.next/static ./.next/static
 USER 1001
 EXPOSE 3000
 CMD ["node","server.js"]
+<<<<<<< HEAD
 =======
 # Use the official Node.js image as base
 FROM node:18-alpine AS builder
@@ -72,3 +76,5 @@ HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 CMD curl -
 # Start the application
 CMD ["npm", "start"]
 >>>>>>> 2fa8dc4 (gh)
+=======
+>>>>>>> 91ed2cb030dd405ca2c09a8a7816e768b6cfe3a0
