@@ -1,0 +1,8 @@
+apiVersion: networking.gke.io/v1
+kind: ManagedCertificate
+metadata:
+  name: sandybeach-cert
+  namespace: dev
+spec:
+  domains:
+    - sandybeach.coffeecoding.co

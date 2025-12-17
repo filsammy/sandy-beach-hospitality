@@ -1,0 +1,17 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: sandybeach
+  namespace: dev
+spec:
+  rules:
+  - host: sandybeach.coffeecoding.co
+    http:
+      paths:
+      - path: /
+        pathType: Prefix
+        backend:
+          service:
+            name: sandybeach
+            port:
+              number: 3000
