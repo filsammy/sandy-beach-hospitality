@@ -50,7 +50,7 @@ jobs:
         with:
           workload_identity_provider: projects/${{ env.PROJECT_NUMBER }}/locations/global/workloadIdentityPools/github-pool/providers/github-provider
           service_account: github-wif-sa@${{ env.PROJECT_ID }}.iam.gserviceaccount.com
-          audience: projects/${{ env.PROJECT_NUMBER }}/locations/global/workloadIdentityPools/github-pool/providers/github-provider
+          # audience: projects/${{ env.PROJECT_NUMBER }}/locations/global/workloadIdentityPools/github-pool/providers/github-provider
 
       # Set up Cloud SDK
       - name: Set up Cloud SDK
