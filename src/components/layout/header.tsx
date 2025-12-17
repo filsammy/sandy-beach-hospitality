@@ -31,7 +31,15 @@ const NavLink = ({
   </Link>
 );
 
-const Logo = ({ onClick }: { onClick?: () => void }) => (
+const Logo = ({
+  onClick,
+  isScrolled,
+  isMobileMenuOpen,
+}: {
+  onClick?: () => void;
+  isScrolled: boolean;
+  isMobileMenuOpen?: boolean;
+}) => (
   <Link
     href="/"
     className="block relative h-20 w-40 sm:h-29 sm:w-44 transition-opacity duration-300"
@@ -41,7 +49,10 @@ const Logo = ({ onClick }: { onClick?: () => void }) => (
       src="/images/sbh-logo-black-scaled.png"
       alt="Sandy Beach Hospitality"
       fill
-      className="object-contain"
+      className={cn(
+        "object-contain transition-all duration-300",
+        !isScrolled && !isMobileMenuOpen ? "brightness-0 invert" : ""
+      )}
     />
   </Link>
 );
@@ -101,7 +112,7 @@ export function Header() {
 
           {/* Centered Logo */}
           <div className="flex-none mx-10">
-            <Logo />
+            <Logo isScrolled={isScrolled} />
           </div>
 
           {/* Right Link Group */}
@@ -131,7 +142,11 @@ export function Header() {
           </button>
 
           {/* Mobile Logo */}
-          <Logo onClick={() => setIsMobileMenuOpen(false)} />
+          <Logo
+            onClick={() => setIsMobileMenuOpen(false)}
+            isScrolled={isScrolled}
+            isMobileMenuOpen={isMobileMenuOpen}
+          />
 
           {/* Empty div for balance */}
           <div className="w-10"></div>
