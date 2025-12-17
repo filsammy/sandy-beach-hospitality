@@ -11,8 +11,8 @@ export function Careers() {
       id="careers"
     >
       <div className="relative flex justify-center px-4 sm:px-6 lg:px-8">
-        <div className="w-full max-w-6xl">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-center">
+        <div className="w-full max-w-7xl">
+          <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.4fr] gap-6 lg:gap-8 items-center">
             {/* Image Section */}
             <FadeIn>
               <div className="lg:hidden">
@@ -36,7 +36,7 @@ export function Careers() {
             </FadeIn>
 
             {/* Text Section */}
-            <div className="text-center lg:text-left space-y-5">
+            <div className="text-center space-y-8 w-full">
               <FadeIn>
                 <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 font-roca">
                   Careers

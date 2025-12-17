@@ -35,7 +35,7 @@ export function TravellersChoice() {
   return (
     <section className="relative w-full overflow-hidden bg-gray-50 py-8 sm:py-12 lg:py-16 bg-[url('/images/sandy-beach-hospitality-bg.png')]">
       <div className="relative flex justify-center px-4 sm:px-6 lg:px-8">
-        <div className="w-full max-w-5xl">
+        <div className="w-full max-w-6xl">
           <FadeIn>
             <div className="mb-8 sm:mb-10 text-center">
               <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold tracking-tight text-gray-900 font-roca">
@@ -68,7 +68,7 @@ export function TravellersChoice() {
                       sizes="(max-width: 768px) 40vw, (max-width: 1024px) 20vw, 180px"
                     />
                   </Link>
-                  <h3 className="mt-3 sm:mt-4 text-center text-lg font-semibold text-gray-700 font-roca">
+                  <h3 className="mt-3 sm:mt-4 text-center text- font-semibold text-gray-700 font-roca">
                     <Link
                       href={award.link}
                       target="_blank"
