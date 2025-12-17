@@ -1,5 +1,6 @@
 "use client";
 
+import { PlaneTraceImage } from "@/components/ui/plane-trace-image";
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
@@ -29,6 +30,12 @@ export function Hero() {
       className="relative h-screen w-full overflow-hidden bg-black text-white"
       id="home"
     >
+      <PlaneTraceImage
+        className="bottom-0 right-0 transform -scale-x-100"
+        width={300}
+        height={300}
+        rotation={-15}
+      />
       {/* Background Slideshow */}
       <div className="absolute inset-0 z-0">
         {HERO_IMAGES.map((src, index) => (

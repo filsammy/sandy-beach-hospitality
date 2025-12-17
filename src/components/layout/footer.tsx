@@ -1,13 +1,29 @@
 "use client";
 
-import { useRef } from "react";
+import { useRef, useEffect } from "react";
 import Link from "next/link";
 import { Facebook, Instagram, Phone, Mail } from "lucide-react";
-import { motion, useInView } from "framer-motion";
+import { motion, useInView, useAnimation } from "framer-motion";
 
 export function Footer() {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-100px" });
+  const isInView = useInView(ref, { margin: "-100px" });
+  const controls = useAnimation();
+
+  useEffect(() => {
+    if (isInView) {
+      // reset then spin again
+      controls.set({ rotate: 0, opacity: 0 });
+      controls.start({
+        rotate: 360,
+        opacity: 1,
+        transition: {
+          rotate: { duration: 2, ease: "easeInOut" },
+          opacity: { duration: 1, ease: "easeOut" },
+        },
+      });
+    }
+  }, [isInView, controls]);
 
   return (
     <footer
@@ -18,24 +34,7 @@ export function Footer() {
       {/* Spinning Background watermark */}
       <motion.div
         initial={{ rotate: 0, opacity: 0 }}
-        animate={
-          isInView
-            ? {
-                rotate: 360,
-                opacity: 1,
-              }
-            : { rotate: 0, opacity: 0 }
-        }
-        transition={{
-          rotate: {
-            duration: 2,
-            ease: "easeInOut",
-          },
-          opacity: {
-            duration: 1,
-            ease: "easeOut",
-          },
-        }}
+        animate={controls}
         className="absolute pointer-events-none opacity-20"
         style={{
           left: "-55%",
@@ -65,7 +64,7 @@ export function Footer() {
                 Sandy Beach Hospitality
               </h2>
 
-              <div className="my-4 sm:my-4 h-1 w-40 sm:w-80 md:w-110 bg-black" />
+              <div className="my-4 h-1 w-40 sm:w-80 md:w-110 bg-black" />
 
               <div className="flex items-center gap-4 sm:gap-6 mb-6 sm:mb-8">
                 <Link
@@ -74,7 +73,6 @@ export function Footer() {
                   className="rounded-full bg-black p-2 sm:p-3 shadow-sm hover:text-brand-orange hover:shadow-md transition-all hover-lift"
                 >
                   <Facebook className="h-5 w-5 sm:h-6 sm:w-6" />
-                  <span className="sr-only">Facebook</span>
                 </Link>
                 <Link
                   href="https://www.instagram.com/sbhph/"
@@ -82,7 +80,6 @@ export function Footer() {
                   className="rounded-full bg-black p-2 sm:p-3 shadow-sm hover:text-brand-orange hover:shadow-md transition-all hover-lift"
                 >
                   <Instagram className="h-5 w-5 sm:h-6 sm:w-6" />
-                  <span className="sr-only">Instagram</span>
                 </Link>
               </div>
             </div>
@@ -94,19 +91,20 @@ export function Footer() {
                   <Phone className="h-5 w-5 sm:h-6 sm:w-6 text-white" />
                 </div>
                 <p className="text-2xl font-bold font-roca">
-                  PHONE:&nbsp;
+                  PHONE:
                   <br />
                   +63-2-8772-6272 loc. 103
                   <br />
                   +63-2-7000-4768
                 </p>
               </div>
+
               <div className="flex items-center gap-2">
                 <div className="rounded-full bg-brand-orange p-2 sm:p-3">
                   <Mail className="h-5 w-5 sm:h-6 sm:w-6 text-white" />
                 </div>
                 <p className="text-2xl font-bold font-roca">
-                  EMAIL:&nbsp;
+                  EMAIL:
                   <br />
                   info@sandybeachhospitality.com
                 </p>
@@ -116,9 +114,9 @@ export function Footer() {
         </div>
       </div>
 
-      {/* Footer Bottom Section - fully covered white overlay */}
+      {/* Footer Bottom */}
       <div className="relative z-10 bg-white/70 border-t border-black">
-        <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 py-4 sm:py-6">
+        <div className="w-full max-w-7xl mx-auto px-4 py-4 sm:py-6">
           <p className="text-center text-xs sm:text-sm text-gray-800 font-roboto">
             © {new Date().getFullYear()} Sandy Beach Hospitality. All rights
             reserved.

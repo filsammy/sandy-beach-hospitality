@@ -1,5 +1,6 @@
 "use client";
 
+import { PlaneTraceImage } from "@/components/ui/plane-trace-image";
 import Image from "next/image";
 import Link from "next/link";
 import { FadeIn } from "@/components/ui/fade-in";
@@ -34,6 +35,12 @@ const AWARDS = [
 export function TravellersChoice() {
   return (
     <section className="relative w-full overflow-hidden bg-gray-50 py-8 sm:py-12 lg:py-16 bg-[url('/images/sandy-beach-hospitality-bg.png')]">
+      <PlaneTraceImage
+        className="top-0 -left-30"
+        width={280}
+        height={280}
+        rotation={60}
+      />
       <div className="relative flex justify-center px-4 sm:px-6 lg:px-8">
         <div className="w-full max-w-6xl">
           <FadeIn>

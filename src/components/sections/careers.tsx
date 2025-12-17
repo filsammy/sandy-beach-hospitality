@@ -1,5 +1,6 @@
 "use client";
 
+import { PlaneTraceImage } from "@/components/ui/plane-trace-image";
 import Image from "next/image";
 import Link from "next/link";
 import { FadeIn } from "@/components/ui/fade-in";
@@ -10,6 +11,12 @@ export function Careers() {
       className="relative w-full overflow-hidden py-8 sm:py-12 lg:py-16 bg-[url('/images/sandy-beach-hospitality-bg.png')]"
       id="careers"
     >
+      <PlaneTraceImage
+        className="top-0 z-0 -right-20 transform -scale-x-100"
+        width={400}
+        height={400}
+        rotation={45}
+      />
       <div className="relative flex justify-center px-4 sm:px-6 lg:px-8">
         <div className="w-full max-w-7xl">
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_1.4fr] gap-6 lg:gap-8 items-center">

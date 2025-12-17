@@ -1,4 +1,5 @@
 "use client";
+import { PlaneTraceImage } from "@/components/ui/plane-trace-image";
 import { FadeIn } from "@/components/ui/fade-in";
 import Image from "next/image";
 import Link from "next/link";
@@ -33,12 +34,18 @@ export function AboutUs() {
       className="relative w-full overflow-hidden bg-cover bg-center bg-no-repeat bg-[url('/images/sandy-beach-hospitality-bg.png')] py-12 sm:py-16 lg:py-24"
       id="about-us"
     >
+      <PlaneTraceImage
+        className="absolute top-1/8 -right-40 -scale-x-100 opacity-60"
+        width={450}
+        height={450}
+        rotation={50}
+      />
       <div className="relative flex justify-center px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-center gap-0 text-center">
+        <div className="mx-auto flex max-w-6xl flex-col items-center justify-center gap-0 text-center">
           {/* Header */}
           <FadeIn direction="left">
             <h2
-              className="inline-block z-10 border-2 border-dashed pt-2 pb-1 px-15
+              className="inline-block z-20 border-2 border-dashed pt-2 pb-1 px-15
                text-xl sm:text-2xl lg:text-3xl xl:text-4xl font-bold tracking-tight text-gray-900 font-roca -rotate-6 bg-stone-100"
             >
               About Us
@@ -46,7 +53,7 @@ export function AboutUs() {
           </FadeIn>
           <FadeIn direction="right">
             <h2
-              className="inline-block z-0 border-2 border-black border-dashed pt-2 pb-1 px-30
+              className="inline-block z-20 border-2 border-black border-dashed pt-2 pb-1 px-30
                text-xl sm:text-2xl lg:text-3xl xl:text-4xl font-bold tracking-tight text-brand-orange font-roca"
             >
               Hey There Wanderers!
@@ -78,7 +85,7 @@ export function AboutUs() {
           </div>
         </div>
       </div>
-      <div className="relative flex justify-center px-4 sm:px-6 lg:px-8 mt-10">
+      <div className="relative z-30 flex justify-center px-4 sm:px-6 lg:px-8 mt-10">
         <div className="w-full max-w-7xl">
           <div className="grid grid-cols-1 gap-6 sm:gap-8 lg:gap-10 md:grid-cols-2 lg:grid-cols-3">
             {BRANDS.map((brand, index) => (

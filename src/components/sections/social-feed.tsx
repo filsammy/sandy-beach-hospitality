@@ -1,5 +1,6 @@
 "use client";
 
+import { PlaneTraceImage } from "@/components/ui/plane-trace-image";
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { X } from "lucide-react";
@@ -175,6 +176,12 @@ export function SocialFeed() {
         className="w-full py-6 sm:py-8 md:py-12 lg:py-16 bg-[url('/images/sandy-beach-hospitality-bg.png')]"
         id="social"
       >
+        <PlaneTraceImage
+        className="top-0 left-0"
+        width={150}
+        height={150}
+        rotation={-20}
+      />
         <div className="relative flex justify-center px-3 sm:px-4 md:px-6 lg:px-8">
           <div className="w-full max-w-7xl">
             <FadeIn>

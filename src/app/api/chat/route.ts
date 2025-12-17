@@ -15,9 +15,7 @@ export async function POST(req: NextRequest) {
         // Call the hybrid AI service (automatically selects Ollama or Gemini)
         const result = await generateButlerResponse(message, history);
 
-        if (result.error) {
-            console.error('Butler response error:', result.error);
-        }
+
 
         return NextResponse.json({
             message: result.text,
@@ -38,7 +36,7 @@ export async function GET() {
     try {
         const status = await getAIStatus();
         return NextResponse.json(status);
-    } catch (error) {
+    } catch {
         return NextResponse.json(
             { error: 'Unable to check AI status' },
             { status: 500 }
