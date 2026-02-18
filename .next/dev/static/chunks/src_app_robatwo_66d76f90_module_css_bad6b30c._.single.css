@@ -1,0 +1,27 @@
+/* [project]/src/app/robatwo_66d76f90.module.css [app-client] (css) */
+@font-face {
+  font-family: robaTwo;
+  src: url("../media/RocaTwo_Bold-s.p.2689caaa.woff") format("woff");
+  font-display: swap;
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: robaTwo Fallback;
+  src: local(Arial);
+  ascent-override: 71.92%;
+  descent-override: 21.36%;
+  line-gap-override: 43.28%;
+  size-adjust: 107.2%;
+}
+
+.robatwo_66d76f90-module__W69rEa__className {
+  font-family: robaTwo, robaTwo Fallback;
+}
+
+.robatwo_66d76f90-module__W69rEa__variable {
+  --font-roca: "robaTwo", "robaTwo Fallback";
+}
+
+/*# sourceMappingURL=src_app_robatwo_66d76f90_module_css_bad6b30c._.single.css.map*/

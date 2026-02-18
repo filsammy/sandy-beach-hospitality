@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[22016,["/_next/static/chunks/8a41bed07b3e1caa.js","/_next/static/chunks/e1272aa9e1dccdef.js","/_next/static/chunks/247eb132b7f7b574.js"],""]
+3:I[97367,["/_next/static/chunks/8a41bed07b3e1caa.js","/_next/static/chunks/e1272aa9e1dccdef.js","/_next/static/chunks/247eb132b7f7b574.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"W8AMUHL7As32-OMY82oRH","rsc":["$","$1","c",{"children":[["$","div",null,{"className":"flex min-h-[70vh] flex-col items-center justify-center px-4 text-center","children":[["$","h2",null,{"className":"text-4xl font-bold text-brand-orange mb-4","children":"404"}],["$","h1",null,{"className":"text-2xl font-bold text-gray-900 mb-6","children":"Page Not Found"}],["$","p",null,{"className":"text-gray-600 mb-8 max-w-md","children":"Sorry, we couldn't find the page you're looking for. It might have been moved or doesn't exist."}],["$","$L2",null,{"href":"/","className":"rounded-full bg-brand-orange px-8 py-3 text-white font-semibold transition-colors hover:bg-brand-orange/90","children":"Return Home"}]]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null
